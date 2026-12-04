@@ -920,5 +920,59 @@
     "difficulty": "Einfach",
     "prepMinutes": 30,
     "cookMinutes": 120
+  },
+  {
+    "id": "014",
+    "title": "Schichtfleisch",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "minutes": 180,
+    "tags": [
+      "Dutch Oven",
+      "Backofen"
+    ],
+    "ingredients": [
+      [
+        1600,
+        "g",
+        "Schweinenacken / Lachsbraten oder Minutensteaks (1,5–1,7 kg)"
+      ],
+      [
+        2,
+        "",
+        "große Gemüsezwiebeln"
+      ],
+      [
+        3,
+        "",
+        "rote Paprika"
+      ],
+      [
+        150,
+        "ml",
+        "BBQ-Sauce (100–200 ml)"
+      ],
+      [
+        null,
+        "",
+        "Fleisch-Rub"
+      ],
+      [
+        300,
+        "g",
+        "Bacon"
+      ]
+    ],
+    "steps": [
+      "Fleisch in etwa 1 cm dicke Scheiben schneiden und mit Rub würzen.",
+      "Paprika und Zwiebeln in etwa 1 cm dicke Scheiben schneiden.",
+      "Dutch Oven mit Bacon auslegen und Fleisch und Gemüse abwechselnd einschichten.",
+      "BBQ-Sauce und restlichen Bacon darauf verteilen.",
+      "2,5–3 Stunden garen: im Backofen bei 160–180 °C oder mit 10–12 Briketts (zwei Drittel oben, ein Drittel unten)."
+    ],
+    "note": "Für ft 4,5. Portionszahl geschätzt; Zeit ohne Vorbereitung.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Mittel"
   }
 ]
