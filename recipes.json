@@ -974,5 +974,112 @@
     "source": "Rezeptsammlung aus Google Drive",
     "image": null,
     "difficulty": "Mittel"
+  },
+  {
+    "id": "015",
+    "title": "Zickentaler Ochsenkessel",
+    "category": "Suppen & Eintöpfe",
+    "servings": 4,
+    "minutes": 120,
+    "cookMinutes": 90,
+    "difficulty": "Mittel",
+    "tags": [
+      "Kessel",
+      "Dutch Oven",
+      "Herd"
+    ],
+    "ingredients": [
+      [
+        500,
+        "g",
+        "Rindergulasch"
+      ],
+      [
+        4,
+        "",
+        "mittelgroße Zwiebeln"
+      ],
+      [
+        500,
+        "g",
+        "festkochende Kartoffeln"
+      ],
+      [
+        400,
+        "g",
+        "Kidneybohnen"
+      ],
+      [
+        40,
+        "g",
+        "Mehl"
+      ],
+      [
+        50,
+        "g",
+        "Butterschmalz"
+      ],
+      [
+        4,
+        "EL",
+        "Paprikapulver edelsüß"
+      ],
+      [
+        2.5,
+        "l",
+        "Rinderbrühe"
+      ],
+      [
+        1,
+        "TL",
+        "Salz"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        1,
+        "TL",
+        "Kümmel"
+      ],
+      [
+        1,
+        "TL",
+        "Bohnenkraut"
+      ],
+      [
+        2,
+        "TL",
+        "Majoran"
+      ],
+      [
+        3,
+        "TL",
+        "gehackte Petersilie"
+      ],
+      [
+        3,
+        "",
+        "Lorbeerblätter"
+      ],
+      [
+        null,
+        "",
+        "Rotweinessig zum Ablöschen, optional Knoblauch"
+      ]
+    ],
+    "steps": [
+      "Rindfleisch in mundgerechte Stücke schneiden, Kartoffeln schälen und würfeln. Kidneybohnen abgießen.",
+      "Zwiebeln fein hacken und im Butterschmalz goldgelb rösten.",
+      "Mehl und Paprikapulver unterrühren und sofort mit Rotweinessig ablöschen.",
+      "Rinderbrühe angießen, Kartoffeln und Bohnen hinzugeben und kurz aufkochen.",
+      "Fleisch und Gewürze hinzufügen.",
+      "Bei geringer Hitze mit halb aufgelegtem Deckel mindestens 90 Minuten köcheln lassen, gelegentlich umrühren und prüfen, ob das Fleisch zart ist."
+    ],
+    "note": "Dazu passt Brot. Gesamtzeit geschätzt, Kochzeit mindestens 90 Minuten.",
+    "source": "Rezeptsammlung aus Google Drive: Zickentaler Ochsenkessel",
+    "image": null
   }
 ]
