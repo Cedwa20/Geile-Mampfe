@@ -65,5 +65,79 @@
       "Kessel",
       "Dutch Oven"
     ]
+  },
+  {
+    "id": "002",
+    "title": "Möhreneintopf mit Mettwurst",
+    "category": "Suppen & Eintöpfe",
+    "servings": 4,
+    "minutes": 40,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "difficulty": "Einfach",
+    "tags": [
+      "Herd",
+      "Kessel",
+      "Dutch Oven"
+    ],
+    "ingredients": [
+      [
+        600,
+        "g",
+        "Möhren"
+      ],
+      [
+        400,
+        "g",
+        "festkochende Kartoffeln"
+      ],
+      [
+        1,
+        "",
+        "große Zwiebel"
+      ],
+      [
+        50,
+        "g",
+        "Butter"
+      ],
+      [
+        100,
+        "ml",
+        "Weißwein"
+      ],
+      [
+        700,
+        "ml",
+        "Gemüsebrühe"
+      ],
+      [
+        4,
+        "",
+        "geräucherte Mettwürste"
+      ],
+      [
+        0.5,
+        "Bund",
+        "Petersilie"
+      ],
+      [
+        null,
+        "",
+        "Muskatnuss, Salz und Pfeffer"
+      ]
+    ],
+    "steps": [
+      "Möhren und Kartoffeln schälen und in mundgerechte Stücke schneiden. Zwiebel fein würfeln.",
+      "Butter erhitzen, Zwiebel glasig dünsten, Möhren und Kartoffeln kurz mitdünsten und würzen.",
+      "Mit Weißwein ablöschen, etwas reduzieren, Brühe angießen und Gemüse weich kochen.",
+      "Mettwurst in Scheiben schneiden und separat ohne zusätzliches Fett anbraten. Petersilie hacken.",
+      "Eintopf kurz anpürieren, stückig lassen und abschmecken.",
+      "Mit Mettwurstscheiben und Petersilie servieren."
+    ],
+    "source": "Nach Frank Rosin, Kabel Eins – Abenteuer Leben",
+    "sourceUrl": "https://www.kabeleins.de/tv/abenteuer-leben/essen-trinken/rezepte/moehreneintopf-mit-mettwurst",
+    "image": null,
+    "note": "Für Kessel und Dutch Oven geeignet; Mettwurst separat anbraten."
   }
 ]
