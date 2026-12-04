@@ -248,57 +248,60 @@
   },
   {
     "id": "004",
-    "title": "Schichtfleisch",
-    "category": "Hauptgerichte",
-    "servings": 6,
-    "minutes": 180,
+    "title": "Dutch-Oven-Brot",
+    "category": "Brot & Gebäck",
+    "servings": 1,
+    "servingsNote": "1 Brot im FT9; Mengen beziehen sich auf einen Laib.",
+    "minutes": 120,
+    "prepMinutes": 15,
+    "restMinutes": 55,
+    "cookMinutes": 50,
+    "difficulty": "Einfach",
     "tags": [
       "Dutch Oven",
-      "Backofen"
+      "Backofen",
+      "Outdoor"
     ],
     "ingredients": [
       [
-        1600,
+        1000,
         "g",
-        "Schweinenacken / Lachsbraten oder Minutensteaks (1,5–1,7 kg)"
+        "Mehl (Weizen, Dinkel, Vollkorn oder gemischt)"
       ],
       [
         2,
-        "",
-        "große Gemüsezwiebeln"
+        "TL",
+        "Salz"
       ],
       [
-        3,
-        "",
-        "rote Paprika"
+        2,
+        "TL",
+        "Zucker"
       ],
       [
-        150,
+        2,
+        "Päckchen",
+        "Trockenhefe"
+      ],
+      [
+        700,
         "ml",
-        "BBQ-Sauce (100–200 ml)"
-      ],
-      [
-        null,
-        "",
-        "Fleisch-Rub"
-      ],
-      [
-        300,
-        "g",
-        "Bacon"
+        "lauwarmes Wasser"
       ]
     ],
     "steps": [
-      "Fleisch in etwa 1 cm dicke Scheiben schneiden und mit Rub würzen.",
-      "Paprika und Zwiebeln in etwa 1 cm dicke Scheiben schneiden.",
-      "Dutch Oven mit Bacon auslegen und Fleisch und Gemüse abwechselnd einschichten.",
-      "BBQ-Sauce und restlichen Bacon darauf verteilen.",
-      "2,5–3 Stunden garen: im Backofen bei 160–180 °C oder mit 10–12 Briketts (zwei Drittel oben, ein Drittel unten)."
+      "Wasser, Hefe und Zucker mischen.",
+      "Mehl und Salz in eine Schüssel geben, Hefemischung hinzufügen und gründlich durchkneten, beispielsweise mit einer Küchenmaschine.",
+      "Optional Katenschinken, Röstzwiebeln oder Kräuter und Gewürze unterkneten. Bei Katenschinken nur 1 TL Salz verwenden.",
+      "Gegebenenfalls von Hand nachkneten und abgedeckt bei Zimmertemperatur ca. 45 Minuten gehen lassen.",
+      "Dutch Oven mit Backpapier auskleiden, Teig nochmals kurz kneten, hineinlegen und oben mehrmals einschneiden.",
+      "Weitere 10 Minuten im Dutch Oven ruhen lassen. Währenddessen den Backofen auf 180 °C Umluft vorheizen bzw. draußen die Briketts vorbereiten.",
+      "Backofen: Mit geschlossenem Deckel 30 Minuten bei 180 °C Umluft backen. Deckel abnehmen und weitere 15–20 Minuten bis zur gewünschten Kruste backen. Alternativ draußen: 5–6 Briketts unter den Dutch Oven und 8–10 auf den Deckel legen. 35–45 Minuten mit geschlossenem Deckel backen.",
+      "Brot nach dem Backen direkt aus dem Dutch Oven nehmen, damit es durch Kondenswasser nicht weich wird. Auf einem Gitter auskühlen lassen."
     ],
-    "note": "Für ft 4,5. Portionszahl geschätzt; Zeit ohne Vorbereitung.",
-    "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
-    "difficulty": "Mittel"
+    "note": "Varianten pro Laib: 200 g Katenschinken (nur 1 TL Salz insgesamt), alternativ 75 g Röstzwiebeln oder Kräuter/Gewürze nach Wahl (Salz entsprechend anpassen). Arbeitszeit 15 Min., Gehzeit 55 Min., Backzeit im Ofen 45–50 Min., draußen 35–45 Min. Brikettanzahl als Richtwert; nur im Freien verwenden.",
+    "source": "Eigenes Rezept des Nutzers",
+    "image": null
   },
   {
     "id": "005",
@@ -917,5 +920,59 @@
     "difficulty": "Einfach",
     "prepMinutes": 30,
     "cookMinutes": 120
+  },
+  {
+    "id": "014",
+    "title": "Schichtfleisch",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "minutes": 180,
+    "tags": [
+      "Dutch Oven",
+      "Backofen"
+    ],
+    "ingredients": [
+      [
+        1600,
+        "g",
+        "Schweinenacken / Lachsbraten oder Minutensteaks (1,5–1,7 kg)"
+      ],
+      [
+        2,
+        "",
+        "große Gemüsezwiebeln"
+      ],
+      [
+        3,
+        "",
+        "rote Paprika"
+      ],
+      [
+        150,
+        "ml",
+        "BBQ-Sauce (100–200 ml)"
+      ],
+      [
+        null,
+        "",
+        "Fleisch-Rub"
+      ],
+      [
+        300,
+        "g",
+        "Bacon"
+      ]
+    ],
+    "steps": [
+      "Fleisch in etwa 1 cm dicke Scheiben schneiden und mit Rub würzen.",
+      "Paprika und Zwiebeln in etwa 1 cm dicke Scheiben schneiden.",
+      "Dutch Oven mit Bacon auslegen und Fleisch und Gemüse abwechselnd einschichten.",
+      "BBQ-Sauce und restlichen Bacon darauf verteilen.",
+      "2,5–3 Stunden garen: im Backofen bei 160–180 °C oder mit 10–12 Briketts (zwei Drittel oben, ein Drittel unten)."
+    ],
+    "note": "Für ft 4,5. Portionszahl geschätzt; Zeit ohne Vorbereitung.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Mittel"
   }
 ]
