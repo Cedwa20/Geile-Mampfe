@@ -302,5 +302,623 @@
     "note": "Varianten pro Laib: 200 g Katenschinken (nur 1 TL Salz insgesamt), alternativ 75 g Röstzwiebeln oder Kräuter/Gewürze nach Wahl (Salz entsprechend anpassen). Arbeitszeit 15 Min., Gehzeit 55 Min., Backzeit im Ofen 45–50 Min., draußen 35–45 Min. Brikettanzahl als Richtwert; nur im Freien verwenden.",
     "source": "Eigenes Rezept des Nutzers",
     "image": null
+  },
+  {
+    "id": "005",
+    "title": "Onkel Wowa Rub – Babushka",
+    "category": "Gewürzmischungen",
+    "servings": 1,
+    "minutes": null,
+    "tags": [
+      "Ohne Kochen"
+    ],
+    "ingredients": [
+      [
+        4,
+        "TL",
+        "brauner Rohrzucker"
+      ],
+      [
+        2,
+        "TL",
+        "schwarzer Pfeffer"
+      ],
+      [
+        3,
+        "TL",
+        "Paprika edelsüß"
+      ],
+      [
+        2,
+        "TL",
+        "Kaffeepulver, gestrichen"
+      ],
+      [
+        4,
+        "TL",
+        "Salz"
+      ],
+      [
+        1,
+        "TL",
+        "Chiliflocken"
+      ],
+      [
+        1,
+        "TL",
+        "Muskatnuss"
+      ],
+      [
+        2,
+        "TL",
+        "Knoblauchgranulat"
+      ]
+    ],
+    "steps": [
+      "Alle Zutaten gründlich mischen und nach Möglichkeit in einer Gewürzmühle fein mahlen."
+    ],
+    "note": "Eine Mischung reicht für etwa 3–4 Schichtfleisch-Zubereitungen im ft 4,5.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Einfach",
+    "servingsNote": "1 Gewürzmischung",
+    "portionUnit": "Mischungen"
+  },
+  {
+    "id": "006",
+    "title": "Onkel Wowa Rub – Kalashnikow",
+    "category": "Gewürzmischungen",
+    "servings": 1,
+    "minutes": null,
+    "tags": [
+      "Ohne Kochen"
+    ],
+    "ingredients": [
+      [
+        4,
+        "TL",
+        "brauner Rohrzucker"
+      ],
+      [
+        3,
+        "TL",
+        "schwarzer Pfeffer"
+      ],
+      [
+        3,
+        "TL",
+        "Paprika edelsüß"
+      ],
+      [
+        2,
+        "TL",
+        "Kaffeepulver, gestrichen"
+      ],
+      [
+        4,
+        "TL",
+        "Salz"
+      ],
+      [
+        2.5,
+        "TL",
+        "Chiliflocken (2–3 TL)"
+      ],
+      [
+        1,
+        "TL",
+        "Muskatnuss"
+      ],
+      [
+        2,
+        "TL",
+        "Knoblauchgranulat"
+      ]
+    ],
+    "steps": [
+      "Alle Zutaten gründlich mischen und nach Möglichkeit in einer Gewürzmühle fein mahlen."
+    ],
+    "note": "Eine Mischung reicht für etwa 3–4 Schichtfleisch-Zubereitungen im ft 4,5.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Einfach",
+    "servingsNote": "1 Gewürzmischung",
+    "portionUnit": "Mischungen"
+  },
+  {
+    "id": "007",
+    "title": "Bierfleisch",
+    "category": "Hauptgerichte",
+    "servings": 8,
+    "minutes": 90,
+    "tags": [
+      "Dutch Oven",
+      "Herd"
+    ],
+    "ingredients": [
+      [
+        1500,
+        "g",
+        "Schweinenacken"
+      ],
+      [
+        1100,
+        "g",
+        "Zwiebeln (1–1,2 kg)"
+      ],
+      [
+        1,
+        "l",
+        "Bier, vorzugsweise Helles"
+      ],
+      [
+        200,
+        "ml",
+        "saure Sahne"
+      ],
+      [
+        1.5,
+        "EL",
+        "brauner Zucker"
+      ],
+      [
+        1.5,
+        "EL",
+        "Tomatenmark"
+      ],
+      [
+        4.5,
+        "EL",
+        "Senf (4–5 EL)"
+      ],
+      [
+        1,
+        "Bund",
+        "Petersilie"
+      ],
+      [
+        2,
+        "Tüten",
+        "Wildgewürz"
+      ],
+      [
+        null,
+        "",
+        "Wild-Rub, Butterschmalz, Salz, Pfeffer, Spätzle"
+      ]
+    ],
+    "steps": [
+      "Fleisch in kleine Scheiben schneiden und mit Senf und Salz marinieren. Zwiebeln in dünne Scheiben schneiden, Petersilie hacken.",
+      "Im heißen Dutch Oven Fleisch portionsweise in Butterschmalz anbraten und herausnehmen.",
+      "Zwiebeln im Bratensatz anschwitzen, mit Zucker karamellisieren, Tomatenmark mitrösten.",
+      "Nach und nach mit Bier ablöschen, mit Wildgewürz und Pfeffer würzen.",
+      "Fleisch zurückgeben und etwa 90 Minuten köcheln. Beilage vorbereiten.",
+      "Mit saurer Sahne und Petersilie verfeinern, kurz weiterköcheln und mit Spätzle servieren."
+    ],
+    "note": "Für ft 9; Portionen geschätzt, Zeit ohne Vorbereitung. Für ft 4,5 laut Original: 750–1000 g Fleisch, 750 g Zwiebeln, 500 ml Bier, 100 ml saure Sahne, je 1 EL Zucker und Tomatenmark, 3 EL Senf, 1 Tüte Wildgewürz.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Mittel"
+  },
+  {
+    "id": "008",
+    "title": "Grünkohl mit Mettwürstchen",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "minutes": 70,
+    "tags": [
+      "Dutch Oven",
+      "Herd",
+      "Kessel"
+    ],
+    "ingredients": [
+      [
+        1000,
+        "g",
+        "Kartoffeln"
+      ],
+      [
+        1000,
+        "g",
+        "Grünkohl"
+      ],
+      [
+        200,
+        "g",
+        "geräucherter Schinken am Stück"
+      ],
+      [
+        3.5,
+        "",
+        "Zwiebeln (3–4)"
+      ],
+      [
+        8,
+        "",
+        "Mettwürstchen/Pinkel (6–10)"
+      ],
+      [
+        2,
+        "TL",
+        "Salz"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        2,
+        "EL",
+        "Gemüsebrühe"
+      ],
+      [
+        1,
+        "EL",
+        "Senf"
+      ],
+      [
+        null,
+        "",
+        "Wasser, Butterschmalz"
+      ]
+    ],
+    "steps": [
+      "Zwiebeln, Schinken und geschälte Kartoffeln grob würfeln. Grünkohl hacken.",
+      "Schinken in Butterschmalz auslassen und Zwiebeln anschwitzen.",
+      "Kartoffeln, Grünkohl und Gewürze zugeben, mit Wasser bedecken.",
+      "30 Minuten köcheln; bei Kohle zwei Drittel unten, ein Drittel oben.",
+      "Würstchen einstechen, hinzufügen und 20–30 Minuten mitköcheln.",
+      "Würstchen herausnehmen, Gemüse stampfen, mit Senf, Salz und Pfeffer abschmecken. Würstchen zurückgeben und 10 Minuten weitergaren."
+    ],
+    "note": "Für ft 9. Portionen geschätzt; Garzeit 60–70 Minuten.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Mittel"
+  },
+  {
+    "id": "009",
+    "title": "Puten-Schichtfleisch",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "minutes": 180,
+    "tags": [
+      "Dutch Oven",
+      "Backofen"
+    ],
+    "ingredients": [
+      [
+        1600,
+        "g",
+        "Puten- oder Hähnchenfleisch (1,5–1,7 kg)"
+      ],
+      [
+        2,
+        "",
+        "große Gemüsezwiebeln"
+      ],
+      [
+        3,
+        "",
+        "rote Paprika"
+      ],
+      [
+        150,
+        "ml",
+        "BBQ-Sauce (100–200 ml)"
+      ],
+      [
+        0.25,
+        "Flasche",
+        "Süß-Sauer-Sauce"
+      ],
+      [
+        null,
+        "",
+        "Hähnchengewürz"
+      ],
+      [
+        300,
+        "g",
+        "Bacon"
+      ]
+    ],
+    "steps": [
+      "Fleisch in ca. 1 cm dicke Scheiben schneiden und würzen. Paprika und Zwiebeln in Scheiben schneiden.",
+      "Dutch Oven mit Bacon auslegen, Gemüse und Fleisch abwechselnd einschichten.",
+      "BBQ- und Süß-Sauer-Sauce sowie restlichen Bacon darauf geben.",
+      "2,5–3 Stunden bei 160–180 °C im Backofen oder mit 10–12 Briketts garen (zwei Drittel oben)."
+    ],
+    "note": "Für ft 4,5; 4–5 normale Zwiebeln als Alternative. Portionen geschätzt.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Mittel"
+  },
+  {
+    "id": "010",
+    "title": "Zwiebelbrot aus dem Dutch Oven",
+    "category": "Brot & Backwaren",
+    "servings": 1,
+    "minutes": 120,
+    "tags": [
+      "Dutch Oven",
+      "Backofen"
+    ],
+    "ingredients": [
+      [
+        1000,
+        "g",
+        "Mehl"
+      ],
+      [
+        2,
+        "Päckchen",
+        "Trockenhefe"
+      ],
+      [
+        1,
+        "Packung",
+        "Kräuterschmelzkäse"
+      ],
+      [
+        2,
+        "TL",
+        "Salz"
+      ],
+      [
+        2,
+        "TL",
+        "Zucker"
+      ],
+      [
+        700,
+        "ml",
+        "Wasser"
+      ],
+      [
+        300,
+        "g",
+        "Butter"
+      ],
+      [
+        2.5,
+        "Tüten",
+        "Zwiebelsuppe (2–3)"
+      ]
+    ],
+    "steps": [
+      "Mehl, Hefe, Kräuterschmelzkäse, Salz, Zucker und lauwarmes Wasser zu einem Teig kneten.",
+      "45–60 Minuten gehen lassen.",
+      "Weiche Butter und Zwiebelsuppenpulver zu einer Creme verrühren.",
+      "Teig etwa 5 mm dick rechteckig ausrollen, mit Creme bestreichen und in 7–10 cm breite Streifen schneiden.",
+      "Streifen aufrollen und in den mit Backpapier ausgelegten Dutch Oven setzen.",
+      "Bei 170 °C Umluft 30–40 Minuten mit Deckel backen, dann ohne Deckel etwa 15 Minuten bei 180–200 °C bräunen.",
+      "Brot zum Abkühlen aus dem Topf nehmen."
+    ],
+    "note": "Für ft 9, für ft 4,5 halbe Menge. Alternativ ganze Teigplatte aufrollen und auf einem Blech backen. Bei Kohle sparsam mit Unterhitze.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Mittel",
+    "portionUnit": "Brote",
+    "servingsNote": "1 Brot (ft 9)"
+  },
+  {
+    "id": "011",
+    "title": "Pulled Pork – Texas Style",
+    "category": "Hauptgerichte",
+    "servings": 1,
+    "minutes": 390,
+    "tags": [
+      "Grill",
+      "Smoker"
+    ],
+    "ingredients": [
+      [
+        1,
+        "Stück",
+        "Schweinenacken ohne Knochen, ca. 2,5–2,7 kg"
+      ],
+      [
+        7,
+        "EL",
+        "BBQ-Rub (6–8 gehäufte EL)"
+      ],
+      [
+        150,
+        "ml",
+        "BBQ-Sauce"
+      ],
+      [
+        null,
+        "",
+        "Cola, Apfelsaft oder anderes süßes Getränk"
+      ]
+    ],
+    "steps": [
+      "Schweinenacken großzügig mit Rub würzen.",
+      "Grill auf 120 °C indirekte Hitze vorheizen, Rauchpellets zugeben und Fleisch etwa 2 Stunden räuchern.",
+      "Fleisch in stabile Alufolie einschlagen, BBQ-Sauce und etwas Cola oder Saft hinzugeben, dicht verschließen.",
+      "Weitere etwa 4 Stunden bei 160 °C garen; Kerntemperatur und Zartheit prüfen (Ziel 90–95 °C).",
+      "Fleisch in einer Schale auspacken, zupfen und ausgetretenen Saft unterheben."
+    ],
+    "note": "Mengen pro Nacken; Original: 6 Stück bzw. 15–16 kg auf dem Grill. Gesamtzeit etwa 6–7 Stunden; Vorbereitung 15–30 Minuten.",
+    "source": "Rezeptsammlung aus Google Drive",
+    "image": null,
+    "difficulty": "Mittel",
+    "portionUnit": "Schweinenacken",
+    "servingsNote": "Mengen je Stück Schweinenacken"
+  },
+  {
+    "id": "012",
+    "title": "Schlemmer-Schweinemedaillons",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "minutes": 30,
+    "tags": [
+      "Dutch Oven",
+      "Herd"
+    ],
+    "ingredients": [
+      [
+        600,
+        "g",
+        "Schweinefilet"
+      ],
+      [
+        4,
+        "",
+        "rote Zwiebeln"
+      ],
+      [
+        400,
+        "ml",
+        "Gemüsefond"
+      ],
+      [
+        200,
+        "g",
+        "Crème fraîche"
+      ],
+      [
+        2,
+        "EL",
+        "Zitronensaft"
+      ],
+      [
+        2,
+        "EL",
+        "mittelscharfer Senf"
+      ],
+      [
+        2,
+        "EL",
+        "Honig"
+      ],
+      [
+        0.5,
+        "Bund",
+        "Petersilie"
+      ],
+      [
+        0.5,
+        "Bund",
+        "Schnittlauch"
+      ],
+      [
+        2,
+        "EL",
+        "Butterschmalz"
+      ],
+      [
+        null,
+        "",
+        "Salz, Pfeffer"
+      ]
+    ],
+    "steps": [
+      "Filet würzen, in Butterschmalz von allen Seiten bräunen, herausnehmen und in Medaillons schneiden.",
+      "Zwiebelspalten im Bratensatz dünsten.",
+      "Fond, Zitronensaft und Senf einrühren und die Hitze reduzieren.",
+      "Honig, gehackte Kräuter und Crème fraîche zugeben, aufkochen und abschmecken.",
+      "Medaillons in der Sauce fertig garen."
+    ],
+    "note": "",
+    "source": "PDF: Schweinemedaillons aus dem Dutch Oven; Autor nicht angegeben",
+    "image": null,
+    "difficulty": "Einfach",
+    "prepMinutes": 10,
+    "cookMinutes": 20
+  },
+  {
+    "id": "013",
+    "title": "Elsässer Schicht-Filet-Topf",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "minutes": 150,
+    "tags": [
+      "Dutch Oven",
+      "Grill",
+      "Backofen"
+    ],
+    "ingredients": [
+      [
+        800,
+        "g",
+        "Schweinefilet in Medaillons"
+      ],
+      [
+        400,
+        "g",
+        "Lauch"
+      ],
+      [
+        400,
+        "g",
+        "Zwiebeln"
+      ],
+      [
+        50,
+        "g",
+        "Speckwürfel"
+      ],
+      [
+        800,
+        "g",
+        "Kartoffeln"
+      ],
+      [
+        4,
+        "EL",
+        "mittelscharfer Senf"
+      ],
+      [
+        250,
+        "ml",
+        "lieblicher Weißwein"
+      ],
+      [
+        250,
+        "ml",
+        "Gemüsefond"
+      ],
+      [
+        3,
+        "EL",
+        "Crème fraîche"
+      ],
+      [
+        1,
+        "TL",
+        "Thymian"
+      ],
+      [
+        1,
+        "TL",
+        "Majoran"
+      ],
+      [
+        1,
+        "TL",
+        "Knoblauchgranulat"
+      ],
+      [
+        null,
+        "",
+        "Salz, Pfeffer"
+      ]
+    ],
+    "steps": [
+      "Medaillons salzen und pfeffern. Lauch, Zwiebeln und Kartoffeln in Ringe beziehungsweise Scheiben schneiden.",
+      "Zwiebeln auf dem Topfboden verteilen, darauf die Hälfte der Kartoffeln und des Lauchs geben. Mit Kräutern und Knoblauch würzen.",
+      "Fleisch, restlichen Lauch und Kartoffeln einschichten, mit Speck abschließen.",
+      "Fond, Weißwein, Crème fraîche, Senf und Pfeffer verrühren und darüber gießen.",
+      "Zugedeckt zwei Stunden bei 170–180 °C indirekter Hitze garen. Bei Briketts laut Original 9 unten und 15 oben."
+    ],
+    "note": "",
+    "source": "PDF: Rezept Elsässer Schicht Filet Topf; Autor nicht angegeben",
+    "image": null,
+    "difficulty": "Einfach",
+    "prepMinutes": 30,
+    "cookMinutes": 120
   }
 ]
