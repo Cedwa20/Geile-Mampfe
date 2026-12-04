@@ -1,0 +1,64 @@
+[
+  {
+    "id": "001",
+    "title": "Deftiger Linseneintopf mit Mettwurst",
+    "category": "Suppen & Eintöpfe",
+    "servings": 5,
+    "servingsNote": "4–5 Portionen",
+    "minutes": 60,
+    "difficulty": "Einfach",
+    "ingredients": [
+      [
+        500,
+        "g",
+        "Kartoffeln"
+      ],
+      [
+        300,
+        "g",
+        "Möhren"
+      ],
+      [
+        250,
+        "g",
+        "Tellerlinsen, trocken"
+      ],
+      [
+        200,
+        "g",
+        "Lauch"
+      ],
+      [
+        4,
+        "",
+        "geräucherte Mettwürste"
+      ],
+      [
+        1,
+        "",
+        "Zwiebel"
+      ],
+      [
+        1.5,
+        "l",
+        "Brühe"
+      ],
+      [
+        null,
+        "",
+        "Öl, Lorbeer, Majoran, Essig, Salz, Pfeffer, Muskat"
+      ]
+    ],
+    "steps": [
+      "Kartoffeln und Möhren schälen und würfeln. Lauch waschen und in Ringe schneiden. Zwiebel würfeln und Mettwürste in Scheiben schneiden.",
+      "Zwiebel und Mettwurst in Öl anbraten.",
+      "Möhren und Lauch 3 Minuten mitbraten.",
+      "Linsen, Brühe, Lorbeer und Majoran hinzugeben und 20 Minuten köcheln.",
+      "Kartoffeln hinzugeben und 20–25 Minuten weitergaren.",
+      "Mit Essig, Salz, Pfeffer und Muskat abschmecken."
+    ],
+    "note": "Mit Lauch ausprobiert und für sehr lecker befunden. Ursprünglich 200 g Knollensellerie; Lauch ist die einzige vorgesehene Alternative.",
+    "source": "Eigenes Rezept / Chat vom 03.12.2026",
+    "image": null
+  }
+]
