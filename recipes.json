@@ -139,5 +139,111 @@
     "sourceUrl": "https://www.kabeleins.de/tv/abenteuer-leben/essen-trinken/rezepte/moehreneintopf-mit-mettwurst",
     "image": null,
     "note": "Für Kessel und Dutch Oven geeignet; Mettwurst separat anbraten."
+  },
+  {
+    "id": "003",
+    "title": "Harzer Hexentopf",
+    "category": "Suppen & Eintöpfe",
+    "servings": 10,
+    "servingsNote": "10 Portionen (geschätzt)",
+    "minutes": 240,
+    "prepMinutes": 60,
+    "cookMinutes": 180,
+    "difficulty": "Mittel",
+    "tags": [
+      "Kessel",
+      "Dutch Oven",
+      "Herd"
+    ],
+    "ingredients": [
+      [
+        1000,
+        "g",
+        "Gulasch halb Rind, halb Schwein"
+      ],
+      [
+        7,
+        "",
+        "geräucherte Mettenden (6–8)"
+      ],
+      [
+        4,
+        "",
+        "Zwiebeln"
+      ],
+      [
+        350,
+        "ml",
+        "Rotwein"
+      ],
+      [
+        600,
+        "g",
+        "Spitz- und Weißkohl"
+      ],
+      [
+        400,
+        "g",
+        "Knollensellerie"
+      ],
+      [
+        400,
+        "g",
+        "Möhren"
+      ],
+      [
+        2,
+        "Stangen",
+        "Lauch"
+      ],
+      [
+        500,
+        "g",
+        "Kartoffeln"
+      ],
+      [
+        1.5,
+        "l",
+        "Rinderfond"
+      ],
+      [
+        2,
+        "",
+        "Lorbeerblätter"
+      ],
+      [
+        5,
+        "",
+        "Wacholderbeeren"
+      ],
+      [
+        2,
+        "",
+        "Knoblauchzehen"
+      ],
+      [
+        80,
+        "g",
+        "Schweineschmalz"
+      ],
+      [
+        null,
+        "",
+        "Meersalz, Pfeffer, Petersilie"
+      ]
+    ],
+    "steps": [
+      "Gulasch portionsweise in heißem Schmalz anbraten.",
+      "Zwiebeln glasig dünsten, Knoblauch kurz mitbraten.",
+      "Mit Rotwein ablöschen und einkochen lassen.",
+      "Kohl unterrühren und abgedeckt 10–15 Minuten köcheln.",
+      "Klein geschnittene Möhren, Sellerie und Lauch mit etwas Fond dazugeben und 10–20 Minuten köcheln.",
+      "Kartoffeln, restlichen Fond, Lorbeer und Wacholder zugeben.",
+      "Bei Bedarf Fond ergänzen und 60–90 Minuten köcheln lassen. Abschmecken.",
+      "Mettenden einstechen, 15–20 Minuten mitköcheln lassen und mit Petersilie servieren."
+    ],
+    "source": "Eigene Rezeptsammlung: Kessel Rezepte",
+    "image": null,
+    "note": "Portionszahl geschätzt; Original nennt 6–8 Mettenden."
   }
 ]
