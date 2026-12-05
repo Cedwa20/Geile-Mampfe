@@ -1096,5 +1096,58 @@
     "source": "Rezeptsammlung aus Google Drive: Zickentaler Ochsenkessel",
     "image": "images/015.webp",
     "imageGenerated": true
+  },
+  {
+    "id": "017",
+    "title": "Spätzleauflauf mit Schinken und Frühlingszwiebeln",
+    "description": "Ein unkomplizierter Spätzleauflauf mit Schinkenwürfeln, Frühlingszwiebeln und goldbrauner Käsekruste.",
+    "category": "Hauptgerichte",
+    "servings": 3,
+    "servingsNote": "2–4 Portionen (geschätzt); Packungsgrößen im Video nicht genannt.",
+    "minutes": 35,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "difficulty": "Einfach",
+    "tags": [
+      "Backofen"
+    ],
+    "ingredients": [
+      [
+        1,
+        "Packung",
+        "frische Spätzle (Kühlregal)"
+      ],
+      [
+        1,
+        "Packung",
+        "Schinken- oder Speckwürfel"
+      ],
+      [
+        1,
+        "kleine Schüssel",
+        "Frühlingszwiebeln, in Ringen (geschätzt)"
+      ],
+      [
+        1,
+        "Messbecher",
+        "helle Sahnesoße (Zusammensetzung und Volumen unbekannt)"
+      ],
+      [
+        null,
+        "",
+        "geriebener Käse nach Bedarf"
+      ]
+    ],
+    "steps": [
+      "Spätzle, Schinkenwürfel und Frühlingszwiebelringe in eine Auflaufform geben.",
+      "Helle Soße darübergießen und alles vermengen.",
+      "Mit geriebenem Käse bestreuen.",
+      "Im vorgeheizten Backofen goldbraun überbacken. Als geschätzter Richtwert 180–200 °C und 20–25 Minuten; Garzustand prüfen."
+    ],
+    "note": "Portionen, Zeiten, Schwierigkeit und Backtemperatur sind geschätzt. Exakte Gramm- und Milliliterangaben und die Zusammensetzung der hellen Soße sind im Reel nicht erkennbar. Keine bestätigte Soßenrezeptur.",
+    "source": "Instagram – Was meine Kinder lieben | Teil 36 (Urheber im Video nicht eindeutig identifiziert)",
+    "sourceUrl": "https://www.instagram.com/reel/Df-c1IWs5E_/",
+    "image": "",
+    "imageGenerated": false
   }
 ]
