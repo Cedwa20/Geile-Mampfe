@@ -59,12 +59,13 @@
     ],
     "note": "Mit Lauch ausprobiert und für sehr lecker befunden. Ursprünglich 200 g Knollensellerie; Lauch ist die einzige vorgesehene Alternative.",
     "source": "Eigenes Rezept / Chat vom 03.12.2026",
-    "image": null,
+    "image": "images/001.webp",
     "tags": [
       "Herd",
       "Kessel",
       "Dutch Oven"
-    ]
+    ],
+    "imageGenerated": true
   },
   {
     "id": "002",
@@ -137,8 +138,9 @@
     ],
     "source": "Nach Frank Rosin, Kabel Eins – Abenteuer Leben",
     "sourceUrl": "https://www.kabeleins.de/tv/abenteuer-leben/essen-trinken/rezepte/moehreneintopf-mit-mettwurst",
-    "image": null,
-    "note": "Für Kessel und Dutch Oven geeignet; Mettwurst separat anbraten."
+    "image": "images/002.webp",
+    "note": "Für Kessel und Dutch Oven geeignet; Mettwurst separat anbraten.",
+    "imageGenerated": true
   },
   {
     "id": "003",
@@ -243,8 +245,9 @@
       "Mettenden einstechen, 15–20 Minuten mitköcheln lassen und mit Petersilie servieren."
     ],
     "source": "Eigene Rezeptsammlung: Kessel Rezepte",
-    "image": null,
-    "note": "Portionszahl geschätzt; Original nennt 6–8 Mettenden."
+    "image": "images/003.webp",
+    "note": "Portionszahl geschätzt; Original nennt 6–8 Mettenden.",
+    "imageGenerated": true
   },
   {
     "id": "004",
@@ -301,7 +304,8 @@
     ],
     "note": "Varianten pro Laib: 200 g Katenschinken (nur 1 TL Salz insgesamt), alternativ 75 g Röstzwiebeln oder Kräuter/Gewürze nach Wahl (Salz entsprechend anpassen). Arbeitszeit 15 Min., Gehzeit 55 Min., Backzeit im Ofen 45–50 Min., draußen 35–45 Min. Brikettanzahl als Richtwert; nur im Freien verwenden.",
     "source": "Eigenes Rezept des Nutzers",
-    "image": null
+    "image": "images/dutch-oven-brot.png",
+    "imageGenerated": true
   },
   {
     "id": "005",
@@ -359,10 +363,11 @@
     ],
     "note": "Eine Mischung reicht für etwa 3–4 Schichtfleisch-Zubereitungen im ft 4,5.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
+    "image": "images/005.webp",
     "difficulty": "Einfach",
     "servingsNote": "1 Gewürzmischung",
-    "portionUnit": "Mischungen"
+    "portionUnit": "Mischungen",
+    "imageGenerated": true
   },
   {
     "id": "006",
@@ -420,10 +425,11 @@
     ],
     "note": "Eine Mischung reicht für etwa 3–4 Schichtfleisch-Zubereitungen im ft 4,5.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
+    "image": "images/006.webp",
     "difficulty": "Einfach",
     "servingsNote": "1 Gewürzmischung",
-    "portionUnit": "Mischungen"
+    "portionUnit": "Mischungen",
+    "imageGenerated": true
   },
   {
     "id": "007",
@@ -497,8 +503,9 @@
     ],
     "note": "Für ft 9; Portionen geschätzt, Zeit ohne Vorbereitung. Für ft 4,5 laut Original: 750–1000 g Fleisch, 750 g Zwiebeln, 500 ml Bier, 100 ml saure Sahne, je 1 EL Zucker und Tomatenmark, 3 EL Senf, 1 Tüte Wildgewürz.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
-    "difficulty": "Mittel"
+    "image": "images/007.webp",
+    "difficulty": "Mittel",
+    "imageGenerated": true
   },
   {
     "id": "008",
@@ -573,8 +580,9 @@
     ],
     "note": "Für ft 9. Portionen geschätzt; Garzeit 60–70 Minuten.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
-    "difficulty": "Mittel"
+    "image": "images/008.webp",
+    "difficulty": "Mittel",
+    "imageGenerated": true
   },
   {
     "id": "009",
@@ -631,8 +639,9 @@
     ],
     "note": "Für ft 4,5; 4–5 normale Zwiebeln als Alternative. Portionen geschätzt.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
-    "difficulty": "Mittel"
+    "image": "images/009.webp",
+    "difficulty": "Mittel",
+    "imageGenerated": true
   },
   {
     "id": "010",
@@ -697,10 +706,11 @@
     ],
     "note": "Für ft 9, für ft 4,5 halbe Menge. Alternativ ganze Teigplatte aufrollen und auf einem Blech backen. Bei Kohle sparsam mit Unterhitze.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
+    "image": "images/010.webp",
     "difficulty": "Mittel",
     "portionUnit": "Brote",
-    "servingsNote": "1 Brot (ft 9)"
+    "servingsNote": "1 Brot (ft 9)",
+    "imageGenerated": true
   },
   {
     "id": "011",
@@ -743,10 +753,11 @@
     ],
     "note": "Mengen pro Nacken; Original: 6 Stück bzw. 15–16 kg auf dem Grill. Gesamtzeit etwa 6–7 Stunden; Vorbereitung 15–30 Minuten.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
+    "image": "images/011.webp",
     "difficulty": "Mittel",
     "portionUnit": "Schweinenacken",
-    "servingsNote": "Mengen je Stück Schweinenacken"
+    "servingsNote": "Mengen je Stück Schweinenacken",
+    "imageGenerated": true
   },
   {
     "id": "012",
@@ -824,10 +835,11 @@
     ],
     "note": "",
     "source": "PDF: Schweinemedaillons aus dem Dutch Oven; Autor nicht angegeben",
-    "image": null,
+    "image": "images/012.webp",
     "difficulty": "Einfach",
     "prepMinutes": 10,
-    "cookMinutes": 20
+    "cookMinutes": 20,
+    "imageGenerated": true
   },
   {
     "id": "013",
@@ -916,10 +928,11 @@
     ],
     "note": "",
     "source": "PDF: Rezept Elsässer Schicht Filet Topf; Autor nicht angegeben",
-    "image": null,
+    "image": "images/013.webp",
     "difficulty": "Einfach",
     "prepMinutes": 30,
-    "cookMinutes": 120
+    "cookMinutes": 120,
+    "imageGenerated": true
   },
   {
     "id": "014",
@@ -972,8 +985,9 @@
     ],
     "note": "Für ft 4,5. Portionszahl geschätzt; Zeit ohne Vorbereitung.",
     "source": "Rezeptsammlung aus Google Drive",
-    "image": null,
-    "difficulty": "Mittel"
+    "image": "images/014.webp",
+    "difficulty": "Mittel",
+    "imageGenerated": true
   },
   {
     "id": "015",
@@ -1080,6 +1094,7 @@
     ],
     "note": "Dazu passt Brot. Gesamtzeit geschätzt, Kochzeit mindestens 90 Minuten.",
     "source": "Rezeptsammlung aus Google Drive: Zickentaler Ochsenkessel",
-    "image": null
+    "image": "images/015.webp",
+    "imageGenerated": true
   }
 ]
