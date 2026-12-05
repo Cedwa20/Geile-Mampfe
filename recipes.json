@@ -1096,5 +1096,106 @@
     "source": "Rezeptsammlung aus Google Drive: Zickentaler Ochsenkessel",
     "image": "images/015.webp",
     "imageGenerated": true
+  },
+  {
+    "id": "016",
+    "title": "Winzerfleisch aus dem Dutch Oven",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "minutes": 135,
+    "prepMinutes": 25,
+    "restMinutes": 60,
+    "cookMinutes": 50,
+    "difficulty": "Mittel",
+    "tags": [
+      "Dutch Oven",
+      "Herd"
+    ],
+    "ingredients": [
+      [
+        500,
+        "g",
+        "Schweinenackensteaks"
+      ],
+      [
+        500,
+        "g",
+        "Kartoffeln"
+      ],
+      [
+        1,
+        "kleiner Kopf",
+        "Spitzkohl"
+      ],
+      [
+        250,
+        "ml",
+        "Weißwein"
+      ],
+      [
+        3,
+        "",
+        "Möhren"
+      ],
+      [
+        2,
+        "",
+        "Zwiebeln"
+      ],
+      [
+        1,
+        "Becher",
+        "Crème fraîche"
+      ],
+      [
+        400,
+        "ml",
+        "Brühe"
+      ],
+      [
+        200,
+        "g",
+        "Schmelzkäse"
+      ],
+      [
+        1,
+        "",
+        "milde Chili"
+      ],
+      [
+        null,
+        "",
+        "Knoblauch"
+      ],
+      [
+        null,
+        "",
+        "Senf"
+      ],
+      [
+        null,
+        "",
+        "BBQ-Rub"
+      ],
+      [
+        null,
+        "",
+        "Bratöl"
+      ]
+    ],
+    "steps": [
+      "Nackensteaks beidseitig mit Senf bestreichen und mit BBQ-Rub würzen. Zwiebeln würfeln, Knoblauch und Chili hacken und zum Fleisch geben. Weißwein angießen und abgedeckt mindestens 1 Stunde im Kühlschrank marinieren.",
+      "Kartoffeln und Möhren würfeln, Spitzkohl putzen und in dünne Streifen schneiden.",
+      "Fleisch aus der Marinade nehmen, abtropfen lassen und in heißem Öl beidseitig kräftig anbraten. Beiseitestellen.",
+      "Zwiebeln, Knoblauch und Chili aus der Marinade im Dutch Oven in etwas Öl anschwitzen. Kartoffeln und Möhren mitrösten.",
+      "Mit der restlichen Weißweinmarinade ablöschen, aufkochen und etwas reduzieren.",
+      "Fleisch in Streifen schneiden und mit dem Bratensaft hinzugeben. Zunächst 300 ml Brühe, Crème fraîche und Schmelzkäse einrühren. Restliche Brühe nach Bedarf ergänzen.",
+      "Spitzkohl daraufgeben, Deckel schließen und bei geringer Hitze 30–45 Minuten köcheln lassen, bis Fleisch und Kartoffeln gar sind."
+    ],
+    "note": "FT6. Marinieren auch über Nacht möglich. Alternativ Weißkohl oder Wirsing verwenden; statt BBQ-Rub Salz, Pfeffer und Paprika. Optional Frühlingszwiebeln oder Weintrauben ergänzen. Zeitangaben für Vorbereitung und gesamte Kochzeit geschätzt; Gesamtzeit inklusive 60 Minuten Marinieren, Gemüse kann parallel vorbereitet werden.",
+    "source": "MC.ELLISDA'S OUTDOOR COOKING – #292 Winzerfleisch aus dem Dutch Oven (19.07.2020)",
+    "sourceUrl": "https://www.youtube.com/watch?v=LulBkh55vCw",
+    "image": "",
+    "imageGenerated": false
   }
 ]
