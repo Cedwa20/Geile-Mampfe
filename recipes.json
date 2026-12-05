@@ -1200,53 +1200,64 @@
   },
   {
     "id": "017",
-    "title": "Spätzleauflauf mit Schinken und Frühlingszwiebeln",
-    "description": "Ein unkomplizierter Spätzleauflauf mit Schinkenwürfeln, Frühlingszwiebeln und goldbrauner Käsekruste.",
+    "title": "Spätzleauflauf nach Flammkuchen-Art",
+    "description": "Ein cremiger Spätzleauflauf mit Schinkenwürfeln, Frühlingszwiebeln, Schmand und goldbrauner Käsekruste.",
     "category": "Hauptgerichte",
-    "servings": 3,
-    "servingsNote": "2–4 Portionen (geschätzt); Packungsgrößen im Video nicht genannt.",
-    "minutes": 35,
+    "servings": 5,
+    "servingsNote": "4–6 Portionen laut Originalrezept.",
+    "minutes": 30,
     "prepMinutes": 10,
-    "cookMinutes": 25,
+    "cookMinutes": 20,
     "difficulty": "Einfach",
     "tags": [
       "Backofen"
     ],
     "ingredients": [
       [
-        1,
-        "Packung",
-        "frische Spätzle (Kühlregal)"
+        1000,
+        "g",
+        "Knöpfle, Spätzle oder gekochte Nudeln"
+      ],
+      [
+        300,
+        "g",
+        "Schinkenwürfel"
       ],
       [
         1,
-        "Packung",
-        "Schinken- oder Speckwürfel"
+        "Bund",
+        "Frühlingszwiebeln"
       ],
       [
-        1,
-        "kleine Schüssel",
-        "Frühlingszwiebeln, in Ringen (geschätzt)"
+        2,
+        "Becher",
+        "Schmand (Bechergröße nicht angegeben)"
       ],
       [
-        1,
-        "Messbecher",
-        "helle Sahnesoße (Zusammensetzung und Volumen unbekannt)"
+        400,
+        "ml",
+        "Gemüsebrühe"
+      ],
+      [
+        175,
+        "g",
+        "Reibekäse (150–200 g)"
       ],
       [
         null,
         "",
-        "geriebener Käse nach Bedarf"
+        "Pfeffer nach Geschmack"
       ]
     ],
     "steps": [
-      "Spätzle, Schinkenwürfel und Frühlingszwiebelringe in eine Auflaufform geben.",
-      "Helle Soße darübergießen und alles vermengen.",
-      "Mit geriebenem Käse bestreuen.",
-      "Im vorgeheizten Backofen goldbraun überbacken. Als geschätzter Richtwert 180–200 °C und 20–25 Minuten; Garzustand prüfen."
+      "Frühlingszwiebeln in Ringe schneiden.",
+      "Schmand mit der Gemüsebrühe verrühren und mit Pfeffer würzen. Laut Original etwa 1 EL Brühenpulver mit dem Wasser verwenden.",
+      "Spätzle, Schinkenwürfel und Frühlingszwiebeln in einer Auflaufform vermengen.",
+      "Schmand-Brühe-Mischung unterheben und mit Reibekäse bestreuen.",
+      "Bei 180–200 °C Umluft etwa 20 Minuten goldbraun überbacken."
     ],
-    "note": "Portionen, Zeiten, Schwierigkeit und Backtemperatur sind geschätzt. Exakte Gramm- und Milliliterangaben und die Zusammensetzung der hellen Soße sind im Reel nicht erkennbar. Keine bestätigte Soßenrezeptur.",
-    "source": "Instagram – Was meine Kinder lieben | Teil 36 (Urheber im Video nicht eindeutig identifiziert)",
+    "note": "Mengen, Portionsbereich, Backzeit und Temperatur laut Originalbeschreibung. Vorbereitungszeit und Schwierigkeitsgrad geschätzt. Portionsskalierung basiert auf 5 Portionen (Mitte des Originalbereichs 4–6); Reibekäse 175 g als Mitte der Originalspanne 150–200 g. Schmand-Bechergröße nicht genannt.",
+    "source": "Instagram: kochen_mit_k – Spätzle Auflauf, Flammkuchenstyle",
     "sourceUrl": "https://www.instagram.com/reel/Df-c1IWs5E_/",
     "image": "",
     "imageGenerated": false
