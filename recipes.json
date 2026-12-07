@@ -1504,5 +1504,272 @@
     "sourceUrl": "https://www.instagram.com/reel/DgfKwmkIBDU/",
     "image": "images/020.png",
     "imageGenerated": true
+  },
+  {
+    "id": "021",
+    "title": "Lángos aus der Heißluftfritteuse",
+    "description": "Knusprige ungarische Hefeteigfladen, mit wenig Öl gebacken und mit frischer Quarkcreme und verschiedenen Toppings belegt.",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "portionUnit": "Stück",
+    "servingsNote": "6 Lángos; je nach Korbgröße in mehreren Durchgängen backen.",
+    "minutes": 88,
+    "prepMinutes": 20,
+    "restMinutes": 60,
+    "cookMinutes": 8,
+    "difficulty": "Einfach",
+    "tags": [
+      "Heißluftfritteuse",
+      "Vegetarisch",
+      "Ungarisch",
+      "Hefeteig",
+      "Snack",
+      "Streetfood"
+    ],
+    "ingredients": [
+      [
+        350,
+        "g",
+        "Weizenmehl"
+      ],
+      [
+        0.75,
+        "Päckchen",
+        "Trockenhefe (alternativ 10 g Frischhefe je 6 Stück)"
+      ],
+      [
+        125,
+        "ml",
+        "Wasser"
+      ],
+      [
+        75,
+        "ml",
+        "Milch"
+      ],
+      [
+        1,
+        "TL",
+        "Salz"
+      ],
+      [
+        0.5,
+        "TL",
+        "Zucker"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Bestreichen"
+      ],
+      [
+        250,
+        "g",
+        "Magerquark"
+      ],
+      [
+        100,
+        "g",
+        "Crème fraîche"
+      ],
+      [
+        1,
+        "geh. EL",
+        "gehackte Petersilie"
+      ],
+      [
+        null,
+        "",
+        "Salz und Pfeffer für die Quarkcreme"
+      ],
+      [
+        null,
+        "",
+        "Frühlingszwiebeln"
+      ],
+      [
+        null,
+        "",
+        "Zwiebelringe"
+      ],
+      [
+        null,
+        "",
+        "Tomatenstückchen"
+      ],
+      [
+        null,
+        "",
+        "geriebener Käse (bei vegetarischer Variante ohne tierisches Lab)"
+      ]
+    ],
+    "steps": [
+      "Milch und Wasser auf etwa 37 °C erwärmen.",
+      "Mehl, Hefe, Wasser, Milch, Salz und Zucker zu einem geschmeidigen Hefeteig verkneten.",
+      "Den Teig abgedeckt mindestens 60 Minuten an einem warmen Ort gehen lassen, bis sich das Volumen verdoppelt hat.",
+      "In gleich große Portionen teilen und daraus dünne Fladen formen.",
+      "Die Fladen beidseitig mit etwas Öl bestreichen.",
+      "Bei 200 °C in der Heißluftfritteuse etwa 8 Minuten je Durchgang goldbraun backen.",
+      "Magerquark, Crème fraîche und Petersilie verrühren und mit Salz und Pfeffer abschmecken.",
+      "Die fertigen Lángos mit der Quarkcreme bestreichen und nach Belieben belegen."
+    ],
+    "note": "Vorbereitungszeit und Schwierigkeit geschätzt. Gesamtzeit mindestens ca. 88 Minuten bei einem Backdurchgang; weitere Durchgänge verlängern sie. Alternativ 10 g Frischhefe pro 6 Stück (entsprechend skalieren). Toppings nach Belieben, Mengen nicht angegeben. Ergänzende Tipps: Rand etwas dicker lassen; Fladen nicht stapeln; optional Knoblauch in die Creme geben.",
+    "source": "Instagram – Airfryer Langos (eingereichte Screenshots)",
+    "sourceUrl": null,
+    "image": "images/021.webp",
+    "imageGenerated": true
+  },
+  {
+    "id": "022",
+    "title": "Schweinemedaillons mit Pasta in cremiger Tomatensoße",
+    "description": "Kurz angebratenes Schweinefilet in würziger Tomaten-Sahne-Soße aus dem Backofen, kombiniert mit italienischer Pasta.",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "portionUnit": "Portionen",
+    "servingsNote": "6 Portionen geschätzt; Originalmenge 2 Schweinefilets (800–1.000 g).",
+    "minutes": 50,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "difficulty": "Einfach",
+    "tags": [
+      "Backofen",
+      "Herd",
+      "Schweinefleisch",
+      "Pasta",
+      "Auflauf",
+      "Familiengericht"
+    ],
+    "ingredients": [
+      [
+        900,
+        "g",
+        "Schweinefilet (800–1.000 g je 6 Portionen)"
+      ],
+      [
+        2,
+        "EL",
+        "Olivenöl"
+      ],
+      [
+        null,
+        "",
+        "Salz, Pfeffer und Paprikapulver für das Fleisch"
+      ],
+      [
+        250,
+        "ml",
+        "Sahne"
+      ],
+      [
+        500,
+        "ml",
+        "passierte Tomaten"
+      ],
+      [
+        400,
+        "g",
+        "gehackte Tomaten"
+      ],
+      [
+        200,
+        "g",
+        "Crème fraîche"
+      ],
+      [
+        200,
+        "g",
+        "Schmand"
+      ],
+      [
+        2,
+        "",
+        "Zwiebeln"
+      ],
+      [
+        2,
+        "",
+        "Knoblauchzehen"
+      ],
+      [
+        1.5,
+        "EL",
+        "Tomatenmark (1–2 EL je 6 Portionen)"
+      ],
+      [
+        1,
+        "EL",
+        "Parmesan für die Soße"
+      ],
+      [
+        2,
+        "TL",
+        "italienische Kräuter"
+      ],
+      [
+        1,
+        "TL",
+        "Oregano"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver"
+      ],
+      [
+        1,
+        "TL",
+        "Honig"
+      ],
+      [
+        2,
+        "TL",
+        "Salz"
+      ],
+      [
+        0.5,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        null,
+        "",
+        "Chili nach Geschmack"
+      ],
+      [
+        500,
+        "g",
+        "italienische Nudelnester (z. B. Tagliatelle)"
+      ],
+      [
+        null,
+        "",
+        "Salz für das Nudelwasser"
+      ],
+      [
+        null,
+        "",
+        "etwas Nudelwasser"
+      ],
+      [
+        null,
+        "",
+        "Parmesan zum Servieren"
+      ]
+    ],
+    "steps": [
+      "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "Schweinefilets von Sehnen befreien, in etwa 3 cm dicke Medaillons schneiden und mit Salz, Pfeffer und Paprikapulver würzen.",
+      "Zwiebeln fein würfeln und Knoblauch pressen. Alle Zutaten für die Soße verrühren.",
+      "Olivenöl in einer Pfanne erhitzen und die Medaillons von jeder Seite etwa eine Minute scharf anbraten.",
+      "Fleisch in eine große Auflaufform legen, mit der Soße übergießen und etwa 25 Minuten im Backofen garen.",
+      "Währenddessen die Nudeln bissfest kochen und etwas Nudelwasser auffangen.",
+      "Medaillons aus der Form nehmen, Nudeln unter die Soße heben und bei Bedarf etwas Nudelwasser hinzufügen.",
+      "Fleisch wieder auf die Nudeln legen, mit Soße überziehen und mit Parmesan servieren."
+    ],
+    "note": "Portionszahl, Vorbereitungszeit, Gesamtzeit und Schwierigkeit geschätzt. Für die Skalierung wurden die Mittelwerte der Originalspannen verwendet: 800–1.000 g Schweinefilet und 1–2 EL Tomatenmark für 6 Portionen. Nudeln erst zum Schluss unterheben. Eine normale Auflaufform ersetzt die im Original genannte Ofenhexe. Garzeit an die Dicke der Medaillons anpassen.",
+    "source": "Instagram – Schweinemedaillons mit Pasta, Werbung für Pampered Chef (eingereichte Screenshots)",
+    "sourceUrl": null,
+    "image": "images/022.webp",
+    "imageGenerated": true
   }
 ]
