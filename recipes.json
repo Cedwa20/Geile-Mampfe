@@ -1332,5 +1332,87 @@
     "sourceUrl": "https://www.instagram.com/reel/DgnSXaatfb8/",
     "image": "images/018.webp",
     "imageGenerated": true
+  },
+  {
+    "id": "019",
+    "title": "High-Protein-Wikingerpfanne",
+    "description": "Cremige Reis-Gemüse-Pfanne mit Rinderhackbällchen, Erbsen, Möhren, Frischkäse und Kefir. Ideal für Meal Prep.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "minutes": 45,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "difficulty": "Einfach",
+    "tags": [
+      "Herd",
+      "One-Pot",
+      "Proteinreich",
+      "Meal Prep"
+    ],
+    "ingredients": [
+      [
+        400,
+        "g",
+        "fettreduziertes Rinderhackfleisch"
+      ],
+      [
+        1,
+        "",
+        "Ei (Größe M)"
+      ],
+      [
+        1,
+        "TL",
+        "Senf"
+      ],
+      [
+        160,
+        "g",
+        "Reis (roh)"
+      ],
+      [
+        350,
+        "ml",
+        "Wasser mit Brühe (Brühenmenge nicht angegeben)"
+      ],
+      [
+        300,
+        "g",
+        "Erbsen (TK)"
+      ],
+      [
+        600,
+        "g",
+        "Möhren (ca. 6 Stück)"
+      ],
+      [
+        200,
+        "g",
+        "Frischkäse light"
+      ],
+      [
+        100,
+        "ml",
+        "Kefir"
+      ],
+      [
+        null,
+        "",
+        "Salz, Pfeffer, Muskat und etwas Bratöl"
+      ]
+    ],
+    "steps": [
+      "Hackfleisch mit Ei, Senf, Salz und Pfeffer vermengen und für 4 Portionen etwa 14 kleine Hackbällchen formen.",
+      "Etwas Öl in einer großen Pfanne erhitzen und die Hackbällchen rundherum kräftig anbraten.",
+      "Reis waschen, zu den Hackbällchen geben und kurz mit anbraten.",
+      "Mit Wasser und Brühe ablöschen. Erbsen und in Scheiben geschnittene Möhren hinzufügen.",
+      "Mit Salz, Pfeffer und Muskat würzen, umrühren und bei niedriger bis mittlerer Hitze ca. 25 Minuten köcheln lassen, bis Reis und Hackbällchen vollständig gar sind. Bei Bedarf etwas Wasser ergänzen.",
+      "Frischkäse und Kefir zum Schluss unterrühren, abschmecken und kurz ziehen lassen."
+    ],
+    "note": "Nährwerte laut Original pro Portion: ca. 540 kcal, 42 g Eiweiß, 53 g Kohlenhydrate, 17 g Fett. Diese Angaben wurden nicht nachgerechnet und können angesichts der angegebenen Zutatenmengen abweichen. Vorbereitungszeit und gesamte Kochzeit geschätzt. Die genaue Brühen- und Ölmenge ist nicht angegeben.",
+    "source": "Instagram: @protein_tobi – High Protein Wikinger Pfanne (Nutzer-Screenshots)",
+    "sourceUrl": "https://www.instagram.com/protein_tobi/",
+    "image": "images/019.webp",
+    "imageGenerated": true
   }
 ]
