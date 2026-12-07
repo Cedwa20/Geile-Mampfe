@@ -1261,5 +1261,76 @@
     "sourceUrl": "https://www.instagram.com/reel/Df-c1IWs5E_/",
     "image": "images/017.webp",
     "imageGenerated": true
+  },
+  {
+    "id": "018",
+    "title": "Hähnchen-Gyros-Auflauf mit Schupfnudeln",
+    "description": "Cremiger, proteinreicher Auflauf mit Hähnchen-Gyros, roter Paprika, Schupfnudeln und goldbrauner Käsekruste. Ohne vorheriges Anbraten.",
+    "category": "Hauptgerichte",
+    "servings": 3,
+    "minutes": 60,
+    "prepMinutes": 10,
+    "cookMinutes": 50,
+    "difficulty": "Einfach",
+    "tags": [
+      "Backofen",
+      "Hähnchen",
+      "Proteinreich",
+      "Meal Prep",
+      "Auflauf",
+      "Einfach",
+      "One-Pot"
+    ],
+    "ingredients": [
+      [
+        500,
+        "g",
+        "Feine Schupfnudeln"
+      ],
+      [
+        400,
+        "g",
+        "Hähnchen-Gyros"
+      ],
+      [
+        2,
+        "",
+        "rote Zwiebeln"
+      ],
+      [
+        3,
+        "",
+        "kleine rote Paprika"
+      ],
+      [
+        250,
+        "ml",
+        "Kochsahne (7 % Fett)"
+      ],
+      [
+        80,
+        "g",
+        "Light-Gratinkäse"
+      ],
+      [
+        null,
+        "",
+        "Salz, Pfeffer, Zeus-Gewürzmischung oder Gyros-Gewürz"
+      ]
+    ],
+    "steps": [
+      "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "Zwiebeln schälen und in feine Streifen schneiden. Paprika entkernen und klein schneiden.",
+      "Schupfnudeln, Hähnchen-Gyros, Zwiebeln und Paprika in eine Auflaufform geben.",
+      "Kochsahne hinzufügen, mit Salz, Pfeffer und Gyros-Gewürz würzen und gründlich vermengen.",
+      "20 Minuten backen.",
+      "Umrühren und weitere 20 Minuten backen.",
+      "Käse gleichmäßig verteilen und weitere 5–10 Minuten goldbraun überbacken. Das Hähnchenfleisch muss vollständig durchgegart sein."
+    ],
+    "note": "Alternativ selbst gewürzte Hähnchenbrust verwenden. Herkömmliche Sahne und normaler Gratinkäse verändern die Nährwerte. Gut für Meal Prep. Nährwerte pro Portion laut Original: 649 kcal, 66,9 g Kohlenhydrate, 42,4 g Eiweiß, 22,0 g Fett. Vorbereitungszeit (10 Minuten) und abschließendes Überbacken (5–10 Minuten) geschätzt; Gesamtzeit ca. 55–60 Minuten.",
+    "source": "Instagram: @gourmet_leicht – Gyros-Auflauf",
+    "sourceUrl": "https://www.instagram.com/reel/DgnSXaatfb8/",
+    "image": "images/018.webp",
+    "imageGenerated": true
   }
 ]
