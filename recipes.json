@@ -1771,5 +1771,411 @@
     "sourceUrl": null,
     "image": "images/022.webp",
     "imageGenerated": true
+  },
+  {
+    "category": "Hauptgerichte",
+    "difficulty": "Einfach",
+    "imageGenerated": true,
+    "id": "023",
+    "title": "Spätzleblech mit Hähnchen",
+    "description": "Überbackene Spätzle mit mariniertem Hähncheninnenfilet, Zwiebeln, cremiger Kräuter-Frischkäse-Soße und Cheddar. Ohne vorheriges Anbraten.",
+    "servings": 6,
+    "minutes": 45,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "tags": [
+      "Backofen",
+      "Hähnchen",
+      "Auflauf",
+      "One-Pot",
+      "Feierabendküche"
+    ],
+    "ingredients": [
+      [
+        1000,
+        "g",
+        "Spätzle aus der Kühltheke"
+      ],
+      [
+        1,
+        "",
+        "Zwiebel"
+      ],
+      [
+        1,
+        "",
+        "rote Zwiebel"
+      ],
+      [
+        800,
+        "g",
+        "Hähncheninnenfilet"
+      ],
+      [
+        3,
+        "EL",
+        "Öl"
+      ],
+      [
+        1,
+        "geh. TL",
+        "Paprikapulver edelsüß für die Marinade"
+      ],
+      [
+        1,
+        "geh. TL",
+        "Oregano"
+      ],
+      [
+        1,
+        "TL",
+        "Salz für die Marinade"
+      ],
+      [
+        0.25,
+        "TL",
+        "schwarzer Pfeffer für die Marinade"
+      ],
+      [
+        1,
+        "Packung",
+        "Buko Pikante Kräuter (Kräuterfrischkäse; Packungsgröße nicht angegeben)"
+      ],
+      [
+        300,
+        "ml",
+        "Wasser"
+      ],
+      [
+        250,
+        "g",
+        "Kochsahne (7 % Fett)"
+      ],
+      [
+        1,
+        "geh. TL",
+        "Speisestärke"
+      ],
+      [
+        2,
+        "TL",
+        "Gemüsebrühenpulver"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver edelsüß für die Soße"
+      ],
+      [
+        1,
+        "TL",
+        "Salz für die Soße"
+      ],
+      [
+        0.25,
+        "TL",
+        "Pfeffer für die Soße"
+      ],
+      [
+        70,
+        "g",
+        "Cheddar"
+      ]
+    ],
+    "steps": [
+      "Den Backofen auf 210 °C Ober-/Unterhitze vorheizen.",
+      "Spätzle auf einem tiefen Backblech oder in einer großen Auflaufform verteilen.",
+      "Beide Zwiebeln schälen, halbieren, klein schneiden und über die Spätzle geben.",
+      "Hähncheninnenfilet mit Öl, Paprika, Oregano, Salz und Pfeffer marinieren und gleichmäßig auf den Spätzle verteilen.",
+      "Kräuterfrischkäse, Wasser, Kochsahne, Speisestärke, Gemüsebrühenpulver, Paprika, Salz und Pfeffer mit einem Schneebesen glatt rühren.",
+      "Die Soße gleichmäßig über Fleisch und Spätzle gießen.",
+      "Cheddar frisch reiben und darüberstreuen.",
+      "Auf der untersten Einschubebene etwa 30 Minuten backen, bis das Hähnchen vollständig durchgegart ist."
+    ],
+    "note": "Portionszahl, Vorbereitungszeit und Schwierigkeit geschätzt. Die Packungsgröße des Frischkäses ist im Original nicht angegeben. Anstelle des Pampered-Chef-Backblechs James eignet sich ein tiefes Backblech oder eine große Auflaufform.",
+    "source": "Instagram: @schlemmer.mix – Spätzleblech (Nutzer-Screenshots)",
+    "sourceUrl": "https://www.instagram.com/schlemmer.mix/",
+    "image": "images/023.webp"
+  },
+  {
+    "category": "Hauptgerichte",
+    "difficulty": "Einfach",
+    "imageGenerated": true,
+    "id": "024",
+    "title": "Cremiger Hackfleisch-Gemüsereis",
+    "description": "Herzhafte Reispfanne mit krümelig gebratenem Rinderhackfleisch, Buttergemüse und einer cremigen Sahne-Frischkäse-Soße.",
+    "servings": 4,
+    "minutes": 35,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "tags": [
+      "Herd",
+      "One-Pot",
+      "Rindfleisch",
+      "Reis",
+      "Meal Prep",
+      "Feierabendküche"
+    ],
+    "ingredients": [
+      [
+        400,
+        "g",
+        "Rinderhackfleisch"
+      ],
+      [
+        1,
+        "",
+        "Zwiebel"
+      ],
+      [
+        2,
+        "",
+        "Frühlingszwiebeln"
+      ],
+      [
+        2,
+        "",
+        "Knoblauchzehen"
+      ],
+      [
+        1,
+        "Packung",
+        "TK-Buttergemüse (Packungsgröße nicht angegeben)"
+      ],
+      [
+        350,
+        "g",
+        "Reis, ungekocht"
+      ],
+      [
+        600,
+        "ml",
+        "Rinderbrühe"
+      ],
+      [
+        200,
+        "ml",
+        "Sahne"
+      ],
+      [
+        1,
+        "EL",
+        "Frischkäse"
+      ],
+      [
+        null,
+        "",
+        "Salz"
+      ],
+      [
+        null,
+        "",
+        "Paprikapulver"
+      ],
+      [
+        null,
+        "",
+        "Knoblauchgewürz"
+      ],
+      [
+        null,
+        "",
+        "Schnittlauch zum Garnieren"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Anbraten"
+      ]
+    ],
+    "steps": [
+      "Zwiebel, Frühlingszwiebeln und Knoblauch klein schneiden.",
+      "Hackfleisch in einer großen Pfanne mit etwas Öl krümelig anbraten. Zwiebel hinzufügen und mitdünsten.",
+      "Mit Salz, Paprikapulver und Knoblauchgewürz würzen. Knoblauch und Frühlingszwiebeln kurz mitbraten.",
+      "Buttergemüse dazugeben und mit anbraten. Ungekochten Reis unterheben.",
+      "Rinderbrühe und Sahne angießen und umrühren.",
+      "Zugedeckt bei mittlerer Hitze etwa 12–15 Minuten köcheln lassen, bis der Reis gar ist. Gelegentlich umrühren und bei Bedarf Flüssigkeit nachgießen.",
+      "Frischkäse unterrühren, abschmecken und mit Schnittlauch garnieren."
+    ],
+    "note": "Portionszahl, Vorbereitungszeit, gesamte Kochzeit und Schwierigkeit geschätzt. Packungsgröße des Buttergemüses nicht angegeben. Garzeit hängt von der Reissorte ab. Als eigenständige Variante zur Wikingerpfanne (019) freigegeben.",
+    "source": "Instagram: @joeskochwelt – Hackfleisch Gemüsereis (Nutzer-Screenshots)",
+    "sourceUrl": "https://www.instagram.com/joeskochwelt/",
+    "image": "images/024.webp"
+  },
+  {
+    "category": "Hauptgerichte",
+    "difficulty": "Einfach",
+    "imageGenerated": true,
+    "id": "025",
+    "title": "Würstchen-Rahmspinat-Nudeln",
+    "description": "Cremige One-Pot-Pasta mit angebratenen Wiener Würstchen, Rahmspinat, Erbsen und einer Tomaten-Crème-fraîche-Soße.",
+    "servings": 4,
+    "minutes": 30,
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "tags": [
+      "Herd",
+      "One-Pot",
+      "Pasta",
+      "Würstchen",
+      "Familiengericht",
+      "Feierabendküche"
+    ],
+    "ingredients": [
+      [
+        1,
+        "",
+        "Zwiebel"
+      ],
+      [
+        4.5,
+        "",
+        "Wiener Würstchen (4–5 je 4 Portionen)"
+      ],
+      [
+        100,
+        "g",
+        "TK-Rahmspinat"
+      ],
+      [
+        3.5,
+        "EL",
+        "Tomatenmark (3–4 EL je 4 Portionen)"
+      ],
+      [
+        750,
+        "ml",
+        "Rinderbrühe (700–800 ml je 4 Portionen)"
+      ],
+      [
+        400,
+        "g",
+        "Nudeln, ungekocht"
+      ],
+      [
+        125,
+        "g",
+        "TK-Erbsen (100–150 g je 4 Portionen)"
+      ],
+      [
+        150,
+        "g",
+        "Crème fraîche"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Anbraten"
+      ],
+      [
+        null,
+        "",
+        "Salz und Pfeffer nach Geschmack"
+      ]
+    ],
+    "steps": [
+      "Zwiebel würfeln und Wiener Würstchen in Scheiben schneiden.",
+      "Öl in einer großen Pfanne erhitzen und Würstchen kräftig anbraten.",
+      "Zwiebel hinzufügen und kurz mitdünsten.",
+      "Tomatenmark kurz mit anrösten. Rahmspinat dazugeben und mit Rinderbrühe aufgießen.",
+      "Ungekochte Nudeln und TK-Erbsen unterheben. Nudeln möglichst mit Flüssigkeit bedecken.",
+      "Zugedeckt bei mittlerer Hitze etwa 12–15 Minuten köcheln lassen und zwischendurch umrühren.",
+      "Crème fraîche unterrühren und weitere 5 Minuten zugedeckt köcheln lassen.",
+      "Mit Salz und Pfeffer abschmecken und servieren."
+    ],
+    "note": "Portionszahl, Vorbereitungszeit, gesamte Kochzeit und Schwierigkeit geschätzt. Skalierung anhand der Mittelwerte der Originalmengen: 4–5 Würstchen, 3–4 EL Tomatenmark, 700–800 ml Brühe und 100–150 g Erbsen. Bei Bedarf Flüssigkeit nachgießen; kurze Nudeln wie Fusilli oder Penne eignen sich gut.",
+    "source": "Instagram: @joeskochwelt – Würstchen Rahmspinat Nudel (Nutzer-Screenshots)",
+    "sourceUrl": "https://www.instagram.com/joeskochwelt/",
+    "image": "images/025.webp"
+  },
+  {
+    "category": "Hauptgerichte",
+    "difficulty": "Einfach",
+    "imageGenerated": true,
+    "id": "026",
+    "title": "Cremige Zwiebel-Speck-Pasta",
+    "description": "Deftige One-Pot-Nudeln mit leicht karamellisierten Zwiebeln, würzigem Speck, cremiger Sahnesoße und geschmolzenem Mozzarella.",
+    "servings": 4,
+    "minutes": 35,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "tags": [
+      "Herd",
+      "One-Pot",
+      "Pasta",
+      "Speck",
+      "Feierabendküche"
+    ],
+    "ingredients": [
+      [
+        4.5,
+        "",
+        "Zwiebeln (4–5 je 4 Portionen)"
+      ],
+      [
+        2,
+        "",
+        "Knoblauchzehen"
+      ],
+      [
+        150,
+        "g",
+        "Speck"
+      ],
+      [
+        350,
+        "g",
+        "Nudeln, ungekocht"
+      ],
+      [
+        600,
+        "ml",
+        "Rinderbrühe"
+      ],
+      [
+        200,
+        "ml",
+        "Sahne"
+      ],
+      [
+        25,
+        "g",
+        "Butter (Richtmenge)"
+      ],
+      [
+        2,
+        "EL",
+        "Balsamico-Essig (Richtmenge)"
+      ],
+      [
+        1,
+        "TL",
+        "Zucker (Richtmenge)"
+      ],
+      [
+        2,
+        "TL",
+        "italienische Kräuter (Richtmenge)"
+      ],
+      [
+        100,
+        "g",
+        "geriebener Mozzarella (Richtmenge)"
+      ]
+    ],
+    "steps": [
+      "Zwiebeln schälen und in dünne Halbringe schneiden. Knoblauch fein hacken.",
+      "Butter in einer großen Pfanne schmelzen und Zwiebeln darin anbraten.",
+      "Balsamico und Zucker hinzufügen und Zwiebeln bei mittlerer Hitze leicht karamellisieren lassen.",
+      "Speck und Knoblauch hinzufügen und kurz mitbraten.",
+      "Ungekochte Nudeln direkt in die Pfanne geben.",
+      "Mit Rinderbrühe und Sahne aufgießen und zugedeckt köcheln lassen, bis die Nudeln bissfest sind.",
+      "Mit italienischen Kräutern abschmecken.",
+      "Geriebene Mozzarella darüberstreuen und etwa zwei Minuten schmelzen lassen."
+    ],
+    "note": "Portionszahl, Vorbereitungs- und Kochzeit, Schwierigkeit sowie Richtmengen für Butter, Balsamico, Zucker, Kräuter und Mozzarella geschätzt. Zwiebelmenge skaliert auf Basis des Mittelwerts 4,5. Statt der beworbenen Produkte Joe's Blattgold und Pasta Buddy werden die in der Quelle genannten Alternativen Balsamico mit Zucker und italienische Kräuter verwendet.",
+    "source": "Instagram: @joeskochwelt – Cremige Zwiebel-Speck-Pasta (Nutzer-Screenshots)",
+    "sourceUrl": "https://www.instagram.com/joeskochwelt/",
+    "image": "images/026.webp"
   }
 ]
