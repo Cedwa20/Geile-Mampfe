@@ -2177,5 +2177,86 @@
     "source": "Instagram: @joeskochwelt – Cremige Zwiebel-Speck-Pasta (Nutzer-Screenshots)",
     "sourceUrl": "https://www.instagram.com/joeskochwelt/",
     "image": "images/026.webp"
+  },
+  {
+    "id": "027",
+    "title": "Rinderschmorbraten mit kleinen Kartoffelklößen",
+    "description": "Langsam geschmortes, zart gezupftes Rindfleisch in einer kräftigen Zwiebel-Knoblauch-Soße, serviert mit kleinen Kartoffelklößen.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "servingsNote": "4 Portionen geschätzt.",
+    "minutes": 260,
+    "prepMinutes": 20,
+    "cookMinutes": 240,
+    "difficulty": "Einfach",
+    "tags": [
+      "Herd",
+      "Rindfleisch",
+      "Schmorgericht",
+      "Familiengericht"
+    ],
+    "ingredients": [
+      [
+        5.5,
+        "",
+        "Zwiebeln (5–6 je 4 Portionen)"
+      ],
+      [
+        5.5,
+        "",
+        "Knoblauchzehen (5–6 je 4 Portionen)"
+      ],
+      [
+        800,
+        "g",
+        "Rindfleisch zum Schmoren"
+      ],
+      [
+        null,
+        "",
+        "Salz"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Anbraten"
+      ],
+      [
+        2,
+        "EL",
+        "Tomatenmark"
+      ],
+      [
+        1.5,
+        "l",
+        "Rinderbrühe"
+      ],
+      [
+        1000,
+        "g",
+        "Kloßteig"
+      ],
+      [
+        null,
+        "",
+        "Joe’s Tomaten Buddy (optional)"
+      ]
+    ],
+    "steps": [
+      "Zwiebeln klein schneiden. Knoblauchzehen schälen und ganz lassen.",
+      "Rindfleisch in vier kleinere Stücke teilen und salzen.",
+      "Öl in einem großen Topf erhitzen, das Fleisch rundherum kräftig anbraten und anschließend herausnehmen.",
+      "Zwiebeln und Knoblauch im selben Topf anschwitzen. Tomatenmark hinzufügen und kurz mitrösten.",
+      "Das Fleisch zurück in den Topf geben und mit der Rinderbrühe aufgießen, bis es gut bedeckt ist.",
+      "Etwa 4 Stunden sanft köcheln lassen, bis das Fleisch sehr zart ist.",
+      "Nach etwa 3½ Stunden aus dem Kloßteig kleine Klöße formen und in siedendem, nicht sprudelnd kochendem Wasser nach Packungsanleitung gar ziehen lassen.",
+      "Das Fleisch mit zwei Gabeln zerpflücken und mit der Soße vermengen. Nach Belieben das optionale Tomatengewürz einrühren.",
+      "Klöße zur Soße geben oder getrennt zusammen anrichten und servieren."
+    ],
+    "note": "Originalmengen und Schmorzeit laut Screenshots. Portionszahl, Vorbereitungszeit und Schwierigkeit geschätzt. Zwiebeln und Knoblauch werden anhand des Mittelwerts 5,5 skaliert; Original jeweils 5–6 Stück. Die genaue Garzeit der Klöße ist nicht genannt und richtet sich nach Größe und Packungsanleitung. Ergänzender Tipp: Geeignet sind z. B. Rinderschulter oder Bug; bei Bedarf die Soße zum Schluss etwas einkochen lassen. Die Klöße garen parallel zum Fleisch.",
+    "source": "Instagram: @joeskochwelt – Kloß Schmorbraten, Teil 29 Kinderrezepte (Nutzer-Screenshots)",
+    "sourceUrl": "https://www.instagram.com/joeskochwelt/",
+    "image": "images/027.webp",
+    "imageGenerated": true
   }
 ]
