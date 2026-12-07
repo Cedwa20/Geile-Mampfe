@@ -1414,5 +1414,95 @@
     "sourceUrl": "https://www.instagram.com/protein_tobi/",
     "image": "images/019.webp",
     "imageGenerated": true
+  },
+  {
+    "id": "020",
+    "title": "Spareribs aus dem Dutch Oven",
+    "description": "Zarte, saftige Spareribs, schneckenförmig auf einem Bett aus Bacon und Zwiebeln geschmort und mit BBQ-Sauce glasiert.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "servingsNote": "4 Portionen geschätzt; Originalmenge: 4 Spareribs-Stränge.",
+    "minutes": 200,
+    "prepMinutes": 20,
+    "cookMinutes": 180,
+    "difficulty": "Einfach",
+    "tags": [
+      "Dutch Oven",
+      "Backofen",
+      "BBQ",
+      "Schweinefleisch"
+    ],
+    "ingredients": [
+      [
+        4,
+        "Stück",
+        "Spareribs"
+      ],
+      [
+        100,
+        "g",
+        "Bacon"
+      ],
+      [
+        300,
+        "g",
+        "Zwiebeln"
+      ],
+      [
+        250,
+        "ml",
+        "BBQ-Sauce"
+      ],
+      [
+        2,
+        "EL",
+        "getrockneter Knoblauch"
+      ],
+      [
+        1,
+        "EL",
+        "geräuchertes Paprikapulver"
+      ],
+      [
+        1,
+        "EL",
+        "Paprikapulver edelsüß"
+      ],
+      [
+        1,
+        "TL",
+        "schwarzer Pfeffer"
+      ],
+      [
+        1,
+        "TL",
+        "Chili"
+      ],
+      [
+        1,
+        "TL",
+        "Koriander"
+      ],
+      [
+        null,
+        "",
+        "Salz nach Geschmack"
+      ]
+    ],
+    "steps": [
+      "Gegebenenfalls die Silberhaut von den Spareribs entfernen.",
+      "Den Boden des Dutch Ovens vollständig mit Bacon auslegen.",
+      "Zwiebeln in dünne Halbringe schneiden und auf dem Bacon verteilen.",
+      "Die Gewürzmischung anrühren, die Spareribs salzen und von beiden Seiten mit der Mischung einreiben.",
+      "Die Spareribs hochkant und schneckenförmig von außen nach innen in den Dutch Oven stellen.",
+      "Die BBQ-Sauce darüber verteilen und mit einem Pinsel verstreichen.",
+      "Den Dutch Oven mit geschlossenem Deckel für 3 Stunden bei 160 °C Ober-/Unterhitze in den vorgeheizten Backofen stellen.",
+      "Sobald sich die Knochen leicht aus dem Fleisch lösen lassen, servieren."
+    ],
+    "note": "Zutatenmengen laut Originalbeschreibung. Salz laut Videoanalyse, nicht in der schriftlichen Zutatenliste. Silberhaut entfernen ist eine optionale Ergänzung. Portionszahl, Vorbereitungszeit und empfohlene Topfgröße (ft6 oder ft9) sind geschätzt.",
+    "source": "Instagram: @viktor_kocht77 – Zarte, leckere Rippchen",
+    "sourceUrl": "https://www.instagram.com/reel/DgfKwmkIBDU/",
+    "image": "images/020.png",
+    "imageGenerated": true
   }
 ]
