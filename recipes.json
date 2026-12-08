@@ -2797,5 +2797,96 @@
       "fingerfood",
       "überbacken"
     ]
+  },
+  {
+    "id": "031",
+    "title": "Rinderbraten aus dem Dutch Oven",
+    "description": "Kräftig angebratener Rinderbraten, langsam in Rinderfond, Rotwein und geröstetem Wurzelgemüse geschmort.",
+    "category": "Hauptgerichte",
+    "servings": 7,
+    "servingsNote": "6–8 Portionen laut Original; Skalierungsbasis 7 Portionen.",
+    "minutes": 185,
+    "prepMinutes": 20,
+    "cookMinutes": 165,
+    "difficulty": "Einfach",
+    "ingredients": [
+      [
+        1000,
+        "g",
+        "Rinderbraten"
+      ],
+      [
+        5,
+        "",
+        "Möhren"
+      ],
+      [
+        1,
+        "Stange",
+        "Lauch"
+      ],
+      [
+        0.5,
+        "Knolle",
+        "Sellerie"
+      ],
+      [
+        1,
+        "EL",
+        "Tomatenmark"
+      ],
+      [
+        500,
+        "ml",
+        "Rinderfond"
+      ],
+      [
+        200,
+        "ml",
+        "Rotwein"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Anbraten"
+      ],
+      [
+        null,
+        "",
+        "Salz, Pfeffer und Zucker nach Geschmack (alternativ Steak Perfection)"
+      ]
+    ],
+    "steps": [
+      "Dutch Oven mit etwas Öl stark erhitzen. Sehnen und überschüssiges Fett vom Braten entfernen.",
+      "Fleisch rundherum kräftig anbraten und herausnehmen.",
+      "Suppengrün würfeln, im Bratensatz anrösten und das Tomatenmark mitrösten. Gemüse und Fleisch würzen.",
+      "Mit Rotwein und Rinderfond ablöschen und vermengen.",
+      "Braten mittig hineinlegen, Deckel schließen und bei 150–180 °C Umgebungstemperatur schmoren.",
+      "Nach 15 Minuten prüfen, ob die Flüssigkeit sanft köchelt. Nach einer Stunde den Flüssigkeitsstand kontrollieren und gegebenenfalls Fond nachgießen.",
+      "Insgesamt etwa zweieinhalb Stunden einschließlich Aufheizphase schmoren."
+    ],
+    "note": "9er Dutch Oven. Rotwein kann vollständig durch zusätzlichen Rinderfond ersetzt werden. Vorbereitungszeit und Anbratzeit geschätzt. Schmorzeit ca. 150 Minuten. Videoanleitung: https://www.youtube.com/watch?v=OffPyAE9GS4",
+    "source": "Meat n Great – Rinderbraten aus dem Dutch Oven",
+    "sourceUrl": "https://meat-n-great.de/rezeptrinderbratenausdemdutchoven/index.php/",
+    "videoUrl": "https://www.youtube.com/watch?v=OffPyAE9GS4",
+    "image": "images/031.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert",
+    "tags": [
+      "Dutch Oven",
+      "Rindfleisch",
+      "Schmorgerichte"
+    ],
+    "searchTags": [
+      "rinderbraten",
+      "rinderschmorbraten",
+      "schmorbraten",
+      "rinderfond",
+      "rotwein",
+      "suppengrün",
+      "möhren",
+      "sellerie",
+      "lauch"
+    ]
   }
 ]
