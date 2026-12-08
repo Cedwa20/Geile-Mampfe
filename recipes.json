@@ -2618,5 +2618,96 @@
       "zwiebeln",
       "fleisch"
     ]
+  },
+  {
+    "id": "029",
+    "title": "Schaschlik mit Buttermilch-Salsa-Marinade",
+    "description": "Saftige Schweinenackenspieße mit einer dreistufigen Marinade aus Zwiebeln, Salsa, Buttermilch und Kräutern.",
+    "category": "Hauptgerichte",
+    "servings": 15,
+    "servingsNote": "15 Spieße; Marinierzeit 14–15 Stunden.",
+    "minutes": 45,
+    "prepMinutes": 30,
+    "cookMinutes": 15,
+    "restMinutes": 840,
+    "difficulty": "Einfach",
+    "ingredients": [
+      [
+        3.3,
+        "kg",
+        "Schweinenacken"
+      ],
+      [
+        1,
+        "kg",
+        "Zwiebeln"
+      ],
+      [
+        300,
+        "g",
+        "Salsa"
+      ],
+      [
+        500,
+        "g",
+        "Buttermilch"
+      ],
+      [
+        20,
+        "g",
+        "Salz"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        10,
+        "g",
+        "Dill"
+      ],
+      [
+        10,
+        "g",
+        "Petersilie"
+      ],
+      [
+        null,
+        "",
+        "Optional zum Servieren: frische Zwiebelringe, Petersilie und dunkles Brot"
+      ]
+    ],
+    "steps": [
+      "Schweinenacken in 2–3 cm große Würfel schneiden. Mit Salz, Pfeffer, Dill und Petersilie gründlich vermengen und 15 Minuten ziehen lassen.",
+      "Salsa unterrühren. Zwiebeln in Ringe schneiden, kräftig mit den Händen ausdrücken und samt Saft unter das Fleisch mischen. Drei Stunden im Kühlschrank marinieren.",
+      "Buttermilch hinzugeben, gründlich vermischen und abgedeckt weitere acht Stunden im Kühlschrank marinieren.",
+      "Erneut durchmischen und weitere drei bis vier Stunden gekühlt marinieren. Etwa alle 30 Minuten umrühren.",
+      "Fleisch gleichmäßig auf breite Edelstahlspieße stecken, sodass keine größeren Stücke überstehen.",
+      "Über gleichmäßiger Holzkohleglut unter regelmäßigem Drehen etwa 13–15 Minuten je Durchgang grillen, bis das Fleisch vollständig durchgegart ist. Ein elektrischer Spießdreher erleichtert das gleichmäßige Grillen.",
+      "Mit frischen dünnen Zwiebelringen, gehackter Petersilie und nach Belieben dunklem Brot servieren."
+    ],
+    "note": "Vorbereitungszeit 30 Minuten geschätzt; Grillzeit je Durchgang. Die Mengen 300 g Salsa und 1 kg Zwiebeln wurden aufgrund von Fehlern der automatischen Videotranskription aus dem Zusammenhang rekonstruiert. Die genaue Salsa-Sorte ist nicht bekannt. Marinierzeit nicht in der aktiven Zeit enthalten.",
+    "source": "https://www.youtube.com/watch?v=80OiAt9xZJo",
+    "image": "images/029.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert",
+    "tags": [
+      "Grill",
+      "Mangal",
+      "Schweinefleisch",
+      "Holzkohle",
+      "Partygerichte"
+    ],
+    "searchTags": [
+      "schaschlik",
+      "shashlik",
+      "fleischspieße",
+      "schweinenacken",
+      "buttermilch",
+      "salsa",
+      "marinade",
+      "zwiebeln"
+    ]
   }
 ]
