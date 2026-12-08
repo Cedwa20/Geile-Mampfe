@@ -2709,5 +2709,93 @@
       "marinade",
       "zwiebeln"
     ]
+  },
+  {
+    "id": "030",
+    "title": "Flammkuchen-Toast",
+    "description": "Knusprig gerösteter Toast mit einer cremigen Frischkäse-Schmand-Mischung, würzigen Schinkenwürfeln, roten Zwiebeln und Frühlingszwiebeln.",
+    "category": "Snacks & Fingerfood",
+    "servings": 8,
+    "servingsNote": "8 Toastscheiben (geschätzt).",
+    "minutes": 25,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "difficulty": "Einfach",
+    "ingredients": [
+      [
+        8,
+        "Scheiben",
+        "Toastbrot"
+      ],
+      [
+        200,
+        "g",
+        "Frischkäse"
+      ],
+      [
+        200,
+        "g",
+        "Schmand"
+      ],
+      [
+        250,
+        "g",
+        "Schinkenwürfel"
+      ],
+      [
+        1,
+        "",
+        "Rote Zwiebel"
+      ],
+      [
+        2,
+        "",
+        "Frühlingszwiebeln"
+      ],
+      [
+        null,
+        "",
+        "Salz und Pfeffer nach Geschmack"
+      ],
+      [
+        null,
+        "",
+        "Optional: geraspelter Gouda"
+      ]
+    ],
+    "steps": [
+      "Grill für indirekte Hitze bei etwa 180 °C vorbereiten. Alternativ den Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+      "Frischkäse und Schmand glatt rühren und mit Salz und Pfeffer würzen.",
+      "Rote Zwiebel fein würfeln und Frühlingszwiebeln klein schneiden. Zusammen mit den Schinkenwürfeln unter die Creme mischen. Einige Frühlingszwiebeln zum Garnieren zurückbehalten.",
+      "Toast auf dem Grill oder im Toaster leicht knusprig rösten.",
+      "Creme gleichmäßig auf den Toastscheiben verteilen. Nach Belieben geraspelten Gouda hinzufügen.",
+      "Bei indirekter Hitze beziehungsweise im Backofen etwa 10–15 Minuten backen, bis der Belag heiß und leicht gebräunt ist.",
+      "Mit den übrigen Frühlingszwiebeln bestreuen und warm servieren."
+    ],
+    "note": "Im Originalvideo wurde auf zusätzlichen Gouda verzichtet. Salz sparsam verwenden, da die Schinkenwürfel bereits salzig sind. Die Toastmenge, Vorbereitungszeit und Backofeneinstellung sind ergänzende Schätzungen. Im Video werden 180 °C und zunächst 10–12 Minuten Grillzeit genannt; tatsächlich dauerte es etwas länger.",
+    "source": "https://www.youtube.com/watch?v=lr39KT3yC1E",
+    "image": "images/030.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert",
+    "tags": [
+      "Grill",
+      "Backofen",
+      "Schnell & einfach",
+      "Fingerfood"
+    ],
+    "searchTags": [
+      "flammkuchen",
+      "toast",
+      "toastbrot",
+      "schmand",
+      "frischkäse",
+      "schinkenwürfel",
+      "speck",
+      "zwiebeln",
+      "frühlingszwiebeln",
+      "snack",
+      "fingerfood",
+      "überbacken"
+    ]
   }
 ]
