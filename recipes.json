@@ -2888,5 +2888,114 @@
       "sellerie",
       "lauch"
     ]
+  },
+  {
+    "id": "032",
+    "title": "Bratkartoffelsuppe aus dem Dutch Oven",
+    "description": "Deftige, cremige Kartoffelsuppe mit gerösteten Kartoffeln, würzigem Speck, Zwiebeln und gegrillter Bratwurst.",
+    "category": "Suppen & Eintöpfe",
+    "servings": 8,
+    "servingsNote": "Portionsanzahl geschätzt.",
+    "minutes": 50,
+    "prepMinutes": 20,
+    "cookMinutes": 30,
+    "difficulty": "Einfach",
+    "ingredients": [
+      [
+        2000,
+        "g",
+        "Kartoffeln, vorwiegend festkochend"
+      ],
+      [
+        400,
+        "ml",
+        "Sahne"
+      ],
+      [
+        1000,
+        "ml",
+        "Milch"
+      ],
+      [
+        350,
+        "g",
+        "Speckwürfel"
+      ],
+      [
+        2,
+        "",
+        "Gemüsezwiebeln"
+      ],
+      [
+        5,
+        "",
+        "grobe Bratwürste"
+      ],
+      [
+        null,
+        "",
+        "Bratkartoffelgewürz"
+      ],
+      [
+        null,
+        "",
+        "Salz"
+      ],
+      [
+        null,
+        "",
+        "Pfeffer"
+      ],
+      [
+        null,
+        "",
+        "Muskat (optional)"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Anbraten (bei Bedarf)"
+      ],
+      [
+        null,
+        "",
+        "Wasser (bei Bedarf)"
+      ]
+    ],
+    "steps": [
+      "Kartoffeln schälen, würfeln und 10 Minuten vorkochen. Anschließend abgießen.",
+      "Gemüsezwiebeln schälen und würfeln.",
+      "Den Dutch Oven erhitzen und darin Zwiebeln und Speck anbraten.",
+      "Die vorgekochten Kartoffelwürfel hinzugeben und mitbraten, bis sie goldbraun sind.",
+      "Sahne und Milch hinzugeben, mit Bratkartoffelgewürz würzen und gründlich verrühren.",
+      "Währenddessen die Bratwürste grillen und in mundgerechte Stücke schneiden.",
+      "Die Suppe 15–20 Minuten köcheln lassen. Mit Salz, Pfeffer und optional Muskat abschmecken.",
+      "Die Kartoffeln mit einem Kartoffelstampfer bis zur gewünschten Konsistenz zerdrücken. Falls die Suppe zu dick wird, etwas Wasser hinzugeben.",
+      "Die kleingeschnittenen Bratwürste unterheben und heiß servieren."
+    ],
+    "note": "Portionsanzahl und Zeitaufteilung geschätzt. Zubereitung nach den vom Nutzer bereitgestellten Originalangaben. Zutatenmengen konnten nicht erneut vollständig an der Originalseite verifiziert werden.",
+    "source": "The BBQ Bear – Bratkartoffelsuppe",
+    "sourceUrl": "https://www.the-bbq-bear.de/rezepte/recipe/588-bratkartoffelsuppe",
+    "videoUrl": "https://www.youtube.com/watch?v=Fvn2M65ZJzs&list=PLV7HshAkCBultydTdPl5RqSEG9_EQcXaE&index=47",
+    "image": "images/032.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert",
+    "tags": [
+      "Dutch Oven",
+      "Grill",
+      "Herd",
+      "Kartoffeln",
+      "Deftig"
+    ],
+    "searchTags": [
+      "bratkartoffelsuppe",
+      "kartoffelsuppe",
+      "kartoffeln",
+      "speck",
+      "zwiebeln",
+      "bratwurst",
+      "milch",
+      "sahne"
+    ]
   }
 ]
