@@ -65,7 +65,14 @@
       "Kessel",
       "Dutch Oven"
     ],
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "linsensuppe",
+      "suppe",
+      "hausmannskost",
+      "fleisch",
+      "wurst"
+    ]
   },
   {
     "id": "002",
@@ -140,7 +147,15 @@
     "sourceUrl": "https://www.kabeleins.de/tv/abenteuer-leben/essen-trinken/rezepte/moehreneintopf-mit-mettwurst",
     "image": "images/002.webp",
     "note": "Für Kessel und Dutch Oven geeignet; Mettwurst separat anbraten.",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "karottensuppe",
+      "möhrensuppe",
+      "gemüseeintopf",
+      "hausmannskost",
+      "fleisch",
+      "wurst"
+    ]
   },
   {
     "id": "003",
@@ -247,7 +262,15 @@
     "source": "Eigene Rezeptsammlung: Kessel Rezepte",
     "image": "images/003.webp",
     "note": "Portionszahl geschätzt; Original nennt 6–8 Mettenden.",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "gulasch",
+      "fleisch",
+      "rindfleisch",
+      "schweinefleisch",
+      "eintopf",
+      "schmortopf"
+    ]
   },
   {
     "id": "004",
@@ -305,7 +328,12 @@
     "note": "Varianten pro Laib: 200 g Katenschinken (nur 1 TL Salz insgesamt), alternativ 75 g Röstzwiebeln oder Kräuter/Gewürze nach Wahl (Salz entsprechend anpassen). Arbeitszeit 15 Min., Gehzeit 55 Min., Backzeit im Ofen 45–50 Min., draußen 35–45 Min. Brikettanzahl als Richtwert; nur im Freien verwenden.",
     "source": "Eigenes Rezept des Nutzers",
     "image": "images/dutch-oven-brot.png",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "brot",
+      "hefeteig",
+      "backen"
+    ]
   },
   {
     "id": "005",
@@ -367,7 +395,13 @@
     "difficulty": "Einfach",
     "servingsNote": "1 Gewürzmischung",
     "portionUnit": "Mischungen",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "gewürzmischung",
+      "grillgewürz",
+      "bbq",
+      "trockenmarinade"
+    ]
   },
   {
     "id": "006",
@@ -429,7 +463,13 @@
     "difficulty": "Einfach",
     "servingsNote": "1 Gewürzmischung",
     "portionUnit": "Mischungen",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "gewürzmischung",
+      "grillgewürz",
+      "bbq",
+      "trockenmarinade"
+    ]
   },
   {
     "id": "007",
@@ -505,7 +545,14 @@
     "source": "Rezeptsammlung aus Google Drive",
     "image": "images/007.webp",
     "difficulty": "Mittel",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "schweinefleisch",
+      "fleisch",
+      "schmortopf",
+      "schmorgericht",
+      "bierbraten"
+    ]
   },
   {
     "id": "008",
@@ -582,7 +629,14 @@
     "source": "Rezeptsammlung aus Google Drive",
     "image": "images/008.webp",
     "difficulty": "Mittel",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "kohl",
+      "wintergericht",
+      "fleisch",
+      "wurst",
+      "hausmannskost"
+    ]
   },
   {
     "id": "009",
@@ -641,7 +695,13 @@
     "source": "Rezeptsammlung aus Google Drive",
     "image": "images/009.webp",
     "difficulty": "Mittel",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "geflügel",
+      "fleisch",
+      "schichtfleisch",
+      "schmortopf"
+    ]
   },
   {
     "id": "010",
@@ -710,7 +770,12 @@
     "difficulty": "Mittel",
     "portionUnit": "Brote",
     "servingsNote": "1 Brot (ft 9)",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "brot",
+      "hefeteig",
+      "backen"
+    ]
   },
   {
     "id": "011",
@@ -757,7 +822,13 @@
     "difficulty": "Mittel",
     "portionUnit": "Schweinenacken",
     "servingsNote": "Mengen je Stück Schweinenacken",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "schweinefleisch",
+      "fleisch",
+      "bbq",
+      "langzeitgaren"
+    ]
   },
   {
     "id": "012",
@@ -839,7 +910,13 @@
     "difficulty": "Einfach",
     "prepMinutes": 10,
     "cookMinutes": 20,
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "schweinefleisch",
+      "fleisch",
+      "filet",
+      "medaillons"
+    ]
   },
   {
     "id": "013",
@@ -932,7 +1009,13 @@
     "difficulty": "Einfach",
     "prepMinutes": 30,
     "cookMinutes": 120,
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "schweinefleisch",
+      "fleisch",
+      "auflauf",
+      "schmortopf"
+    ]
   },
   {
     "id": "014",
@@ -987,7 +1070,12 @@
     "source": "Rezeptsammlung aus Google Drive",
     "image": "images/014.webp",
     "difficulty": "Mittel",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "schweinefleisch",
+      "fleisch",
+      "schmortopf"
+    ]
   },
   {
     "id": "015",
@@ -1095,7 +1183,14 @@
     "note": "Dazu passt Brot. Gesamtzeit geschätzt, Kochzeit mindestens 90 Minuten.",
     "source": "Rezeptsammlung aus Google Drive: Zickentaler Ochsenkessel",
     "image": "images/015.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "rindfleisch",
+      "fleisch",
+      "gulasch",
+      "eintopf",
+      "schmortopf"
+    ]
   },
   {
     "id": "016",
@@ -1196,7 +1291,13 @@
     "source": "MC.ELLISDA'S OUTDOOR COOKING – #292 Winzerfleisch aus dem Dutch Oven (19.07.2020)",
     "sourceUrl": "https://www.youtube.com/watch?v=LulBkh55vCw",
     "image": "images/016.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "schweinefleisch",
+      "fleisch",
+      "schmortopf",
+      "schmorgericht"
+    ]
   },
   {
     "id": "017",
@@ -1260,7 +1361,13 @@
     "source": "Instagram: kochen_mit_k – Spätzle Auflauf, Flammkuchenstyle",
     "sourceUrl": "https://www.instagram.com/reel/Df-c1IWs5E_/",
     "image": "images/017.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "auflauf",
+      "nudelauflauf",
+      "pasta",
+      "fleisch"
+    ]
   },
   {
     "id": "018",
@@ -1331,7 +1438,13 @@
     "source": "Instagram: @gourmet_leicht – Gyros-Auflauf",
     "sourceUrl": "https://www.instagram.com/reel/DgnSXaatfb8/",
     "image": "images/018.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "geflügel",
+      "fleisch",
+      "kartoffelgericht",
+      "gyros"
+    ]
   },
   {
     "id": "019",
@@ -1413,7 +1526,13 @@
     "source": "Instagram: @protein_tobi – High Protein Wikinger Pfanne (Nutzer-Screenshots)",
     "sourceUrl": "https://www.instagram.com/protein_tobi/",
     "image": "images/019.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "rindfleisch",
+      "fleisch",
+      "hackfleisch",
+      "reispfanne"
+    ]
   },
   {
     "id": "020",
@@ -1503,7 +1622,13 @@
     "source": "Instagram: @viktor_kocht77 – Zarte, leckere Rippchen",
     "sourceUrl": "https://www.instagram.com/reel/DgfKwmkIBDU/",
     "image": "images/020.png",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "rippchen",
+      "schweinerippchen",
+      "fleisch",
+      "schweinefleisch"
+    ]
   },
   {
     "id": "021",
@@ -1617,7 +1742,12 @@
     "source": "Instagram – Airfryer Langos (eingereichte Screenshots)",
     "sourceUrl": null,
     "image": "images/021.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "fladenbrot",
+      "hefeteig",
+      "langos"
+    ]
   },
   {
     "id": "022",
@@ -1770,7 +1900,13 @@
     "source": "Instagram – Schweinemedaillons mit Pasta, Werbung für Pampered Chef (eingereichte Screenshots)",
     "sourceUrl": null,
     "image": "images/022.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "schweinefleisch",
+      "fleisch",
+      "nudelgericht",
+      "tomatensauce"
+    ]
   },
   {
     "category": "Hauptgerichte",
@@ -1895,7 +2031,12 @@
     "note": "Portionszahl, Vorbereitungszeit und Schwierigkeit geschätzt. Die Packungsgröße des Frischkäses ist im Original nicht angegeben. Anstelle des Pampered-Chef-Backblechs James eignet sich ein tiefes Backblech oder eine große Auflaufform.",
     "source": "Instagram: @schlemmer.mix – Spätzleblech (Nutzer-Screenshots)",
     "sourceUrl": "https://www.instagram.com/schlemmer.mix/",
-    "image": "images/023.webp"
+    "image": "images/023.webp",
+    "searchTags": [
+      "geflügel",
+      "fleisch",
+      "blechgericht"
+    ]
   },
   {
     "category": "Hauptgerichte",
@@ -2000,7 +2141,12 @@
     "note": "Portionszahl, Vorbereitungszeit, gesamte Kochzeit und Schwierigkeit geschätzt. Packungsgröße des Buttergemüses nicht angegeben. Garzeit hängt von der Reissorte ab. Als eigenständige Variante zur Wikingerpfanne (019) freigegeben.",
     "source": "Instagram: @joeskochwelt – Hackfleisch Gemüsereis (Nutzer-Screenshots)",
     "sourceUrl": "https://www.instagram.com/joeskochwelt/",
-    "image": "images/024.webp"
+    "image": "images/024.webp",
+    "searchTags": [
+      "fleisch",
+      "hackfleisch",
+      "reispfanne"
+    ]
   },
   {
     "category": "Hauptgerichte",
@@ -2086,7 +2232,12 @@
     "note": "Portionszahl, Vorbereitungszeit, gesamte Kochzeit und Schwierigkeit geschätzt. Skalierung anhand der Mittelwerte der Originalmengen: 4–5 Würstchen, 3–4 EL Tomatenmark, 700–800 ml Brühe und 100–150 g Erbsen. Bei Bedarf Flüssigkeit nachgießen; kurze Nudeln wie Fusilli oder Penne eignen sich gut.",
     "source": "Instagram: @joeskochwelt – Würstchen Rahmspinat Nudel (Nutzer-Screenshots)",
     "sourceUrl": "https://www.instagram.com/joeskochwelt/",
-    "image": "images/025.webp"
+    "image": "images/025.webp",
+    "searchTags": [
+      "fleisch",
+      "wurst",
+      "nudelgericht"
+    ]
   },
   {
     "category": "Hauptgerichte",
@@ -2176,7 +2327,12 @@
     "note": "Portionszahl, Vorbereitungs- und Kochzeit, Schwierigkeit sowie Richtmengen für Butter, Balsamico, Zucker, Kräuter und Mozzarella geschätzt. Zwiebelmenge skaliert auf Basis des Mittelwerts 4,5. Statt der beworbenen Produkte Joe's Blattgold und Pasta Buddy werden die in der Quelle genannten Alternativen Balsamico mit Zucker und italienische Kräuter verwendet.",
     "source": "Instagram: @joeskochwelt – Cremige Zwiebel-Speck-Pasta (Nutzer-Screenshots)",
     "sourceUrl": "https://www.instagram.com/joeskochwelt/",
-    "image": "images/026.webp"
+    "image": "images/026.webp",
+    "searchTags": [
+      "fleisch",
+      "nudelgericht",
+      "schweinefleisch"
+    ]
   },
   {
     "id": "027",
@@ -2257,6 +2413,20 @@
     "source": "Instagram: @joeskochwelt – Kloß Schmorbraten, Teil 29 Kinderrezepte (Nutzer-Screenshots)",
     "sourceUrl": "https://www.instagram.com/joeskochwelt/",
     "image": "images/027.webp",
-    "imageGenerated": true
+    "imageGenerated": true,
+    "searchTags": [
+      "rinderbraten",
+      "rinderschmorbraten",
+      "braten",
+      "fleisch",
+      "rindfleisch",
+      "schmortopf",
+      "schmorgericht",
+      "kartoffeln",
+      "klöße",
+      "knödel",
+      "sonntagsbraten",
+      "hausmannskost"
+    ]
   }
 ]
