@@ -2428,5 +2428,195 @@
       "sonntagsbraten",
       "hausmannskost"
     ]
+  },
+  {
+    "id": "028",
+    "title": "Schaschlik von Rudi",
+    "description": "Traditionelle Schaschlikspieße aus Schweinefleisch in einer Zwiebel-Essig-Marinade mit Mineralwasser. Wahlweise klassisch mit saftigem Schweinenacken oder magerer mit Schweinerücken.",
+    "category": "Hauptgerichte",
+    "servings": 14,
+    "servingsNote": "Original: 12–15 Portionen; Skalierung auf Basis von 14 Portionen. Marinierzeit 24–48 Stunden.",
+    "minutes": 65,
+    "prepMinutes": 40,
+    "cookMinutes": 25,
+    "restMinutes": 1440,
+    "difficulty": "Einfach",
+    "ingredients": [
+      [
+        5,
+        "kg",
+        "Schweinenacken"
+      ],
+      [
+        3,
+        "kg",
+        "Zwiebeln"
+      ],
+      [
+        50,
+        "g",
+        "Essig (25 %)"
+      ],
+      [
+        70,
+        "g",
+        "Salz"
+      ],
+      [
+        700,
+        "ml",
+        "Mineralwasser mit Kohlensäure"
+      ],
+      [
+        null,
+        "",
+        "Chiliflocken oder andere Gewürze nach Geschmack"
+      ]
+    ],
+    "variants": [
+      {
+        "title": "Schweinenacken",
+        "servings": 14,
+        "servingsNote": "Original: 12–15 Portionen; Marinierzeit 24–48 Stunden."
+      },
+      {
+        "title": "Schweinerücken",
+        "servings": 9,
+        "servingsNote": "Original: 8–10 Portionen; Marinierzeit 24–48 Stunden.",
+        "ingredients": [
+          [
+            2.65,
+            "kg",
+            "Schweinerücken (2,6–2,7 kg je 9 Portionen)"
+          ],
+          [
+            1.5,
+            "kg",
+            "Zwiebeln"
+          ],
+          [
+            3,
+            "TL",
+            "Salz"
+          ],
+          [
+            2,
+            "TL",
+            "Paprikapulver rosenscharf"
+          ],
+          [
+            1,
+            "TL",
+            "Chiliflocken, gemahlen"
+          ],
+          [
+            30,
+            "ml",
+            "Essig (25 %)"
+          ],
+          [
+            400,
+            "ml",
+            "Mineralwasser mit Kohlensäure"
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "Zwiebeln schälen, in Ringe schneiden und mit Salz und Gewürzen kräftig kneten, bis reichlich Zwiebelsaft austritt. Essig und Mineralwasser hinzugeben und vermischen.",
+      "Fleisch von groben Sehnen und unerwünschtem Bindegewebe befreien, in 4–5 cm große Würfel schneiden und gründlich mit der Zwiebelmarinade vermischen.",
+      "Abgedeckt 24–48 Stunden im Kühlschrank marinieren. Etwa alle 5–8 Stunden durchmischen.",
+      "Fleisch auf breite, flache Metallspieße stecken. Zwiebelringe können nach Geschmack am Fleisch verbleiben.",
+      "Holzkohle durchglühen lassen und die Spieße über gleichmäßiger Glut platzieren.",
+      "Spieße regelmäßig drehen, bis das Fleisch von allen Seiten gebräunt und vollständig durchgegart ist. Je nach Hitze und Stückgröße etwa 15–25 Minuten pro Ladung.",
+      "Heiß servieren."
+    ],
+    "note": "Schaschlik wird klassisch über einem offenen Mangal-Grill direkt über glühender Holzkohle zubereitet. Alternativ eignet sich ein herkömmlicher Grill, möglichst ohne Grillrost, sodass die Spieße frei über der Glut hängen. Falls das nicht möglich ist, können die Spieße auf dem Rost gegrillt werden; dann häufiger wenden. Schweinenacken bleibt durch seinen Fettanteil besonders saftig; Schweinerücken kann schneller austrocknen. Breite, flache Metallspieße erleichtern das Wenden. Vorbereitungszeit 30–45 Minuten und Grillzeit 15–25 Minuten je Ladung geschätzt; Marinierzeit nicht in der angezeigten aktiven Zeit enthalten.",
+    "extras": [
+      {
+        "title": "Resteverwertung der Zwiebelmarinade",
+        "intro": "Noch nicht praktisch erprobte Rezeptvorschläge. Nur durchgehend gekühlte Marinade verwenden. Zwiebeln hatten Kontakt mit rohem Schweinefleisch: vollständig durcherhitzen (mindestens 70 °C für 2 Minuten an allen Stellen); bei Soßen gründlich aufkochen. Bei unterbrochener Kühlkette oder Zweifeln entsorgen. Mengen jeweils pro 500 g abgetropfter Marinadenzwiebeln.",
+        "items": [
+          {
+            "title": "Würzige Schaschliksoße mit Tomaten",
+            "ingredients": [
+              "500 g abgetropfte Marinadenzwiebeln",
+              "500 ml passierte Tomaten",
+              "2 EL Tomatenmark",
+              "2 EL Sonnenblumenöl",
+              "1–2 EL Honig oder brauner Zucker",
+              "1 TL Paprikapulver edelsüß",
+              "Schwarzer Pfeffer",
+              "Optional: Knoblauch, Curry oder geräuchertes Paprikapulver"
+            ],
+            "steps": [
+              "Zwiebeln im Öl vollständig durcherhitzen und goldbraun anbraten.",
+              "Tomatenmark kurz mitrösten. Passierte Tomaten, Honig und Gewürze hinzufügen.",
+              "Aufkochen und 20–30 Minuten köcheln. Nach Belieben pürieren oder stückig belassen und mit Wasser verdünnen. Erst abschmecken, bevor weiteres Salz oder Essig hinzugegeben wird."
+            ]
+          },
+          {
+            "title": "Geschmorte Grillzwiebeln",
+            "ingredients": [
+              "500 g abgetropfte Marinadenzwiebeln",
+              "2 EL Butter oder Sonnenblumenöl",
+              "1 EL brauner Zucker",
+              "Schwarzer Pfeffer"
+            ],
+            "steps": [
+              "Zwiebeln vollständig durcherhitzen und bei mittlerer Hitze 20–30 Minuten weich und goldbraun schmoren.",
+              "Gegen Ende Zucker hinzugeben und leicht karamellisieren. Als Beilage oder zu Fladenbrot servieren."
+            ]
+          },
+          {
+            "title": "Herzhafte Zwiebelsoße",
+            "ingredients": [
+              "500 g abgetropfte Marinadenzwiebeln",
+              "250 ml ungesalzene Fleischbrühe",
+              "30 g Butter",
+              "1 EL Mehl",
+              "Schwarzer Pfeffer",
+              "Optional: 100 ml Sahne"
+            ],
+            "steps": [
+              "Zwiebeln in Butter vollständig durcherhitzen und kräftig anbraten.",
+              "Mit Mehl bestäuben, mit Brühe ablöschen und aufkochen.",
+              "Etwa 20 Minuten einköcheln lassen; nach Belieben mit Sahne verfeinern."
+            ]
+          }
+        ]
+      }
+    ],
+    "source": "Eigenes Rezept / Rudi",
+    "image": "images/028.webp",
+    "images": [
+      "images/028-1.webp",
+      "images/028-2.webp",
+      "images/028-3.webp",
+      "images/028-4.webp",
+      "images/028-5.webp",
+      "images/028-6.webp"
+    ],
+    "imageGenerated": false,
+    "imageEdited": true,
+    "imageSource": "Eigene Aufnahmen, KI-bearbeitet",
+    "tags": [
+      "Grill",
+      "Mangal",
+      "Schweinefleisch",
+      "Holzkohle",
+      "Partygerichte",
+      "Low Carb"
+    ],
+    "searchTags": [
+      "schaschlik",
+      "shashlik",
+      "fleischspieße",
+      "schweinenacken",
+      "schweinerücken",
+      "marinade",
+      "zwiebeln",
+      "fleisch"
+    ]
   }
 ]
