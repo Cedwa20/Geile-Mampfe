@@ -1,9 +1,10 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com https://script.google.com https://script.googleusercontent.com; img-src 'self' blob: data: https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'"><title>Mampfe Admin</title><style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:760px;margin:auto;padding:20px}header{border-bottom:1px solid #888;margin-bottom:20px}label{display:block;margin:12px 0 4px;font-weight:600}input,textarea,select,button{font:inherit;padding:10px;border:1px solid #888;border-radius:8px;box-sizing:border-box}input:not([type=checkbox]),textarea,select{width:100%}textarea{min-height:110px}button{cursor:pointer;margin:8px 4px 8px 0}fieldset{border:1px solid #888;border-radius:12px;padding:16px}fieldset[hidden],section[hidden]{display:none}#status{white-space:pre-wrap}#preview{max-width:240px;max-height:180px}small{display:block}button.primary{background:#344d37;color:white}.row{display:flex;gap:12px;flex-wrap:wrap}.row>label{flex:1;min-width:120px}.row input{display:block}#submissionStatus{margin:0 0 20px}#submissionsFolder:not([href]){display:none}</style></head><body><header><a href="./index.html">← Kochbuch</a><h1>Rezeptverwaltung DEV</h1><p>Änderungen werden direkt auf GitHub im Branch <b>dev</b> gespeichert.</p></header>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com https://script.google.com https://script.googleusercontent.com; img-src 'self' blob: data: https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'"><title>Mampfe Admin</title><style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:760px;margin:auto;padding:20px}header{border-bottom:1px solid #888;margin-bottom:20px}label{display:block;margin:12px 0 4px;font-weight:600}input,textarea,select,button{font:inherit;padding:10px;border:1px solid #888;border-radius:8px;box-sizing:border-box}input:not([type=checkbox]),textarea,select{width:100%}textarea{min-height:110px}button{cursor:pointer;margin:8px 4px 8px 0}fieldset{border:1px solid #888;border-radius:12px;padding:16px}fieldset[hidden],section[hidden]{display:none}#status{white-space:pre-wrap}#preview{max-width:240px;max-height:180px}small{display:block}button.primary{background:#344d37;color:white}.row{display:flex;gap:12px;flex-wrap:wrap}.row>label{flex:1;min-width:120px}.row input{display:block}#submissionStatus{margin:0 0 20px}#submissionsFolder:not([href]){display:none}</style></head><body><header><a href="./index.html">← Kochbuch</a><h1>Rezeptverwaltung DEV</h1><p>Änderungen werden direkt auf GitHub im Branch <b>dev</b> gespeichert.</p></header>
 <fieldset id="submissionStatus">
   <legend>Rezepteinreichungen</legend>
   <form id="submissionLogin" novalidate>
     <label for="submissionCode">Admin-Code für Einreichungen</label>
     <input id="submissionCode" type="password" autocomplete="off" spellcheck="false">
+    <label><input id="submissionRemember" type="checkbox" checked> Auf diesem Gerät 7 Tage angemeldet bleiben</label>
     <button class="primary" type="submit">Einreichungen prüfen</button>
   </form>
   <p id="submissionMessage" role="status" aria-live="polite"></p>
@@ -26,85 +27,4 @@ $("logout").onclick=()=>{token="";recipes=[];sha="";location.reload()};$("reload
 async function imageData(file){if(!["image/jpeg","image/png","image/webp"].includes(file.type)||file.size>20000000)throw Error("Nur JPG, PNG oder WebP bis 20 MB.");const bitmap=await createImageBitmap(file);const ratio=Math.min(1,1200/Math.max(bitmap.width,bitmap.height)),canvas=document.createElement("canvas");canvas.width=Math.max(1,Math.round(bitmap.width*ratio));canvas.height=Math.max(1,Math.round(bitmap.height*ratio));canvas.getContext("2d").drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close();return canvas.toDataURL("image/jpeg",.82).split(",")[1]}
 $("save").onclick=async()=>{if(busy||!token)return;lock(true);try{const old=recipes.find(r=>r.id===$("pick").value),id=old?.id||crypto.randomUUID();const r={...old,id};for(const k of ["title","description","category","note","source","portionUnit"])r[k]=$(k).value.trim();r.tags=[...new Set($("tags").value.split(",").map(s=>s.trim()).filter(Boolean))];r.servings=Number($("servings").value);r.minutes=$("minutes").value===""?null:Number($("minutes").value);r.difficulty=$("difficulty").value;r.steps=$("steps").value.split("\n").map(x=>x.trim()).filter(Boolean);r.ingredients=$("ingredients").value.split("\n").filter(x=>x.trim()).map(line=>{const a=line.split("|").map(x=>x.trim());if(a.length!==3||!a[2])throw Error("Zutatenformat prüfen: "+line);const n=a[0]===""?null:Number(a[0].replace(",","."));if(n!==null&&(!Number.isFinite(n)||n<0))throw Error("Ungültige Menge: "+line);return[n,a[1],a[2]]});if(!r.title||!r.category||!Number.isInteger(r.servings)||r.servings<1||r.servings>1000||!r.ingredients.length||!r.steps.length||r.minutes!==null&&(!Number.isFinite(r.minutes)||r.minutes<0))throw Error("Titel, Kategorie, Grundmenge, Zutaten und Schritte prüfen.");if(old&&old.servings!==r.servings)delete r.servingsNote;if(!confirm("Rezept im Branch "+branch+" speichern?"))return;const latest=await api("/contents/recipes.json?ref="+branch);if(latest.sha!==sha)throw Error("Andere Änderungen vorhanden. Bitte neu laden.");const file=$("image").files[0];if(file){const content=await imageData(file),path="images/"+id+"-"+crypto.randomUUID()+".jpg";await api("/contents/"+path,"PUT",{message:"Rezeptbild hinzufügen",content,branch});r.image=path;r.imageGenerated=$("generated").checked}else if($("removeImage").checked){r.image=null;r.imageGenerated=false}else if(r.image){r.imageGenerated=$("generated").checked}const next=old?recipes.map(x=>x.id===id?r:x):[...recipes,r];const result=await api("/contents/recipes.json","PUT",{message:"Rezept bearbeiten: "+r.title,content:b64(JSON.stringify(next,null,2)),sha,branch});sha=result.content.sha;await load();$("pick").value=id;fill();status("Gespeichert. GitHub Pages übernimmt die Änderung beim nächsten Deployment.")}catch(e){status(e.message)}finally{lock(false)}};
 
-const submissionEndpoint = "https://script.google.com/macros/s/AKfycby6rMNvcIMyu3LJW40huN5567uDa_-DdUQ5lUJkx6j5ttyE5q8KRc8u6AHTDKfjOUg2Mg/exec";
-let submissionSession = null;
-
-function endSubmissionSession() {
-  const session = submissionSession;
-  submissionSession = null;
-  if (session) {
-    clearInterval(session.interval);
-    session.request?.abort();
-    session.code = "";
-  }
-  $("submissionCode").value = "";
-  $("submissionLogin").hidden = false;
-  $("submissionSession").hidden = true;
-  $("submissionsFolder").removeAttribute("href");
-  $("submissionMessage").textContent = "";
-}
-
-async function refreshSubmissions(session) {
-  if (session.request || session !== submissionSession) return;
-  const controller = new AbortController();
-  session.request = controller;
-  const timeout = setTimeout(() => controller.abort(), 20000);
-  $("submissionMessage").textContent = "Einreichungen werden geprüft …";
-  try {
-    const response = await fetch(submissionEndpoint, {
-      method: "POST",
-      body: new URLSearchParams({action: "submissionStatus", adminCode: session.code}),
-      credentials: "omit",
-      cache: "no-store",
-      signal: controller.signal
-    });
-    if (!response.ok) throw new Error();
-    const result = await response.json();
-    if (session !== submissionSession) return;
-    if (result?.error === "access_denied") {
-      endSubmissionSession();
-      $("submissionMessage").textContent = "Zugriff verweigert. Prüfe deinen Admin-Code.";
-      $("submissionCode").focus();
-      return;
-    }
-    const checkedAt = new Date(result?.checkedAt);
-    if (result?.success !== true || !Number.isSafeInteger(result.pendingCount) ||
-        result.pendingCount < 0 || !Number.isFinite(checkedAt.getTime()) ||
-        !/^https:\/\/drive\.google\.com\/drive\/folders\/[\w-]+$/.test(result.folderUrl)) {
-      throw new Error();
-    }
-    $("submissionsFolder").href = result.folderUrl;
-    $("submissionMessage").textContent = result.pendingCount + " ausstehend · geprüft um " +
-      checkedAt.toLocaleTimeString("de-DE", {hour: "2-digit", minute: "2-digit"});
-    session.active = true;
-    if (!session.interval) {
-      session.interval = setInterval(() => refreshSubmissions(session), 300000);
-    }
-  } catch {
-    if (session !== submissionSession) return;
-    if (!session.active) endSubmissionSession();
-    $("submissionMessage").textContent = "Einreichungen konnten gerade nicht geprüft werden.";
-  } finally {
-    clearTimeout(timeout);
-    session.request = null;
-  }
-}
-
-$("submissionLogin").addEventListener("submit", event => {
-  event.preventDefault();
-  const code = $("submissionCode").value;
-  if (!code || submissionSession) return;
-  const session = {code, active: false, interval: 0, request: null};
-  submissionSession = session;
-  $("submissionCode").value = "";
-  $("submissionLogin").hidden = true;
-  $("submissionSession").hidden = false;
-  refreshSubmissions(session);
-});
-$("submissionRefresh").addEventListener("click", () => {
-  if (submissionSession) refreshSubmissions(submissionSession);
-});
-$("submissionLogout").addEventListener("click", endSubmissionSession);
-window.addEventListener("pagehide", endSubmissionSession);
-
-</script></body></html>
+</script><script defer src="./submission-status.js"></script></body></html>
