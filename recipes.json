@@ -2997,5 +2997,207 @@
       "milch",
       "sahne"
     ]
+  },
+  {
+    "id": "033",
+    "title": "Flammkuchenbrötchen – Elsässer Art",
+    "description": "Knusprig überbackene Brötchen mit cremigem Schmand, Crème fraîche, Speck und Zwiebeln.",
+    "category": "Snacks & Fingerfood",
+    "portionUnit": "Brötchenhälften",
+    "minutes": 33,
+    "prepMinutes": 15,
+    "cookMinutes": 18,
+    "difficulty": "Einfach",
+    "source": "Eigene Sammlung – erprobtes Rezept",
+    "tags": [
+      "Backofen",
+      "Schnell & einfach",
+      "Fingerfood"
+    ],
+    "servings": 13,
+    "servingsNote": "Ergibt erfahrungsgemäß 12–14 Brötchenhälften (6–7 ganze Brötchen). Skalierungsbasis: 13 Hälften.",
+    "ingredients": [
+      [
+        6.5,
+        "",
+        "Brötchen (auch Aufbackbrötchen)"
+      ],
+      [
+        400,
+        "g",
+        "Schmand"
+      ],
+      [
+        200,
+        "g",
+        "Crème fraîche"
+      ],
+      [
+        300,
+        "g",
+        "Speckwürfel"
+      ],
+      [
+        3,
+        "",
+        "mittelgroße Zwiebeln"
+      ],
+      [
+        null,
+        "",
+        "Salz"
+      ],
+      [
+        null,
+        "",
+        "Pfeffer"
+      ],
+      [
+        null,
+        "",
+        "Muskatnuss"
+      ],
+      [
+        1,
+        "Bund",
+        "Schnittlauch (optional)"
+      ]
+    ],
+    "steps": [
+      "Den Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "Brötchen halbieren und mit der Schnittfläche nach oben auf ein mit Backpapier ausgelegtes Blech legen.",
+      "Zwiebeln schälen und fein würfeln oder in dünne Halbringe schneiden.",
+      "Schmand und Crème fraîche verrühren. Mit wenig Salz, Pfeffer und Muskatnuss würzen. Zwiebeln und Speckwürfel unterheben.",
+      "Die Masse gleichmäßig auf den Brötchenhälften verteilen.",
+      "Etwa 12–18 Minuten backen, bis der Belag heiß und leicht gebräunt ist. Nach Wunsch mit gehacktem Schnittlauch bestreuen und servieren."
+    ],
+    "note": "Klassisch nach Elsässer Art ohne Käse. Speck ist bereits salzig, daher sparsam nachsalzen. Backzeit je nach Brötchen und Ofen.",
+    "searchTags": [
+      "flammkuchen",
+      "flammkuchenbrötchen",
+      "elsässer",
+      "brötchen",
+      "schmand",
+      "crème fraîche",
+      "speck",
+      "zwiebeln",
+      "überbacken",
+      "snack"
+    ]
+  },
+  {
+    "id": "034",
+    "title": "Pizzabrötchen mit Hackfleisch, Paprika und Mais",
+    "description": "Saftige, überbackene Brötchen mit Hackfleisch, Paprika, Mais, cremiger Tomatenmasse und Gouda. Das Hackfleisch wird nicht vorher angebraten.",
+    "category": "Snacks & Fingerfood",
+    "portionUnit": "Brötchenhälften",
+    "minutes": 33,
+    "prepMinutes": 15,
+    "cookMinutes": 18,
+    "difficulty": "Einfach",
+    "source": "Eigene Sammlung – erprobtes Rezept",
+    "tags": [
+      "Backofen",
+      "Schnell & einfach",
+      "Fingerfood"
+    ],
+    "servings": 20,
+    "servingsNote": "10 ganze Brötchen ergeben 20 Hälften. Zusammen mit den Flammkuchenbrötchen (12–14 Hälften) für ca. 6–8 Personen geplant.",
+    "ingredients": [
+      [
+        10,
+        "",
+        "Brötchen (auch Aufbackbrötchen)"
+      ],
+      [
+        500,
+        "g",
+        "gemischtes Hackfleisch"
+      ],
+      [
+        2,
+        "",
+        "Paprika"
+      ],
+      [
+        285,
+        "g",
+        "Mais, abgetropft"
+      ],
+      [
+        1,
+        "",
+        "große Zwiebel"
+      ],
+      [
+        2,
+        "",
+        "Knoblauchzehen"
+      ],
+      [
+        200,
+        "g",
+        "Schmand"
+      ],
+      [
+        150,
+        "g",
+        "passierte Tomaten"
+      ],
+      [
+        2,
+        "EL",
+        "Tomatenmark"
+      ],
+      [
+        300,
+        "g",
+        "geriebener Gouda"
+      ],
+      [
+        null,
+        "",
+        "Oregano"
+      ],
+      [
+        null,
+        "",
+        "Paprikapulver"
+      ],
+      [
+        null,
+        "",
+        "Salz"
+      ],
+      [
+        null,
+        "",
+        "Pfeffer"
+      ]
+    ],
+    "steps": [
+      "Den Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "Brötchen halbieren und mit der Schnittfläche nach oben auf ein mit Backpapier ausgelegtes Blech legen.",
+      "Paprika und Zwiebel fein würfeln, Knoblauch fein hacken und Mais abtropfen lassen.",
+      "Schmand, passierte Tomaten und Tomatenmark verrühren. Das rohe Hackfleisch fein zerteilen und zusammen mit Paprika, Mais, Zwiebel, Knoblauch und Gouda unterheben. Mit Oregano, Paprikapulver, Salz und Pfeffer würzen.",
+      "Die Masse gleichmäßig und nicht zu dick auf den Brötchenhälften verteilen.",
+      "Bei 200 °C Ober-/Unterhitze etwa 12–18 Minuten backen. Das Hackfleisch muss vollständig durchgegart sein (im Inneren mindestens 70 °C für 2 Minuten); bei Bedarf länger backen."
+    ],
+    "note": "Das Hackfleisch muss nach eigener Erprobung nicht vorher angebraten werden. Es gart direkt auf den Brötchen im Ofen. 285 g abgetropfter Mais entsprechen etwa einer üblichen Dose. Die Backzeit hängt von der Belagdicke und vom Ofen ab.",
+    "searchTags": [
+      "pizza",
+      "pizzabrötchen",
+      "brötchen",
+      "hackfleisch",
+      "paprika",
+      "mais",
+      "zwiebeln",
+      "knoblauch",
+      "schmand",
+      "tomaten",
+      "gouda",
+      "überbacken",
+      "snack"
+    ]
   }
 ]
