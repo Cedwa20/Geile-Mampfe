@@ -3083,7 +3083,10 @@
       "zwiebeln",
       "überbacken",
       "snack"
-    ]
+    ],
+    "image": "images/033.png",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   },
   {
     "id": "034",
@@ -3198,6 +3201,9 @@
       "gouda",
       "überbacken",
       "snack"
-    ]
+    ],
+    "image": "images/034.png",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   }
 ]
