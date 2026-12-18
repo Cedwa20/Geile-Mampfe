@@ -3330,5 +3330,215 @@
     "image": "images/035.webp",
     "imageGenerated": true,
     "imageSource": "KI-generiert"
+  },
+  {
+    "id": "036",
+    "title": "Cremige Hackfleisch-Käse-Nudelpfanne",
+    "description": "Unkomplizierte One-Pot-Nudelpfanne mit Hackfleisch, Buttergemüse und cremiger Käsesoße.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "portionUnit": "Portionen",
+    "ingredients": [
+      [
+        400,
+        "g",
+        "Hackfleisch"
+      ],
+      [
+        1,
+        "",
+        "Zwiebel"
+      ],
+      [
+        1,
+        "Packung",
+        "TK-Buttergemüse (Packungsgröße nicht angegeben)"
+      ],
+      [
+        500,
+        "ml",
+        "Gemüsebrühe"
+      ],
+      [
+        200,
+        "ml",
+        "Sahne"
+      ],
+      [
+        2,
+        "EL",
+        "Schmelzkäse"
+      ],
+      [
+        2,
+        "EL",
+        "Frischkäse"
+      ],
+      [
+        350,
+        "g",
+        "Nudeln, ungekocht"
+      ],
+      [
+        null,
+        "",
+        "Joe’s Pasta Buddy"
+      ],
+      [
+        null,
+        "",
+        "Joe’s Hack Buddy"
+      ]
+    ],
+    "steps": [
+      "Zwiebel schälen und fein würfeln.",
+      "Hackfleisch in einer großen Pfanne krümelig anbraten. Zwiebel hinzugeben und kurz mitbraten.",
+      "Buttergemüse hinzufügen und einige Minuten mitdünsten.",
+      "Mit Gemüsebrühe und Sahne ablöschen. Schmelzkäse und Frischkäse einrühren.",
+      "Mit den Gewürzmischungen abschmecken.",
+      "Ungekochte Nudeln hinzufügen und zugedeckt bei mittlerer Hitze ca. 12 Minuten köcheln lassen. Gelegentlich umrühren und bei Bedarf etwas Wasser ergänzen.",
+      "Sobald die Nudeln gar sind, nochmals durchrühren und servieren."
+    ],
+    "minutes": 30,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "difficulty": "Einfach",
+    "tags": [
+      "Herd",
+      "One Pot",
+      "Schnell & einfach"
+    ],
+    "searchTags": [
+      "hackfleisch",
+      "käse",
+      "nudeln",
+      "pasta",
+      "buttergemüse",
+      "frischkäse",
+      "schmelzkäse",
+      "gemüse",
+      "pfanne"
+    ],
+    "note": "Portionszahl und Gesamtzeit sind Schätzungen. Alternativ zu den Gewürzmischungen Salz, Pfeffer, Paprikapulver, Knoblauch und italienische Kräuter verwenden. Der genaue Reel-Link liegt nicht vor.",
+    "source": "Instagram – Joeskochwelt, Winter Kinderrezepte Teil 25",
+    "sourceUrl": "https://www.instagram.com/joeskochwelt/",
+    "image": "images/036.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
+  },
+  {
+    "id": "037",
+    "title": "Texas BBQ-Sauce",
+    "description": "Süßlich-würzige BBQ-Sauce mit Honig, Senf, Apfelessig und leichter Chilischärfe, inspiriert vom Bar-A-BQ in Montgomery, Texas.",
+    "category": "Soßen & Dips",
+    "servings": 1,
+    "portionUnit": "Ansatz",
+    "servingsNote": "Ein Ansatz ergibt schätzungsweise 450–500 ml.",
+    "ingredients": [
+      [
+        120,
+        "ml",
+        "Ketchup"
+      ],
+      [
+        120,
+        "ml",
+        "Honig"
+      ],
+      [
+        75,
+        "ml",
+        "mittelscharfer Senf"
+      ],
+      [
+        60,
+        "ml",
+        "Apfelessig"
+      ],
+      [
+        45,
+        "ml",
+        "Wasser"
+      ],
+      [
+        2,
+        "EL",
+        "brauner Zucker"
+      ],
+      [
+        2,
+        "EL",
+        "Worcestershiresauce"
+      ],
+      [
+        1,
+        "TL",
+        "schwarzer Pfeffer"
+      ],
+      [
+        1,
+        "TL",
+        "Zwiebelgranulat"
+      ],
+      [
+        1,
+        "TL",
+        "Knoblauchgranulat"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver"
+      ],
+      [
+        1,
+        "TL",
+        "Kreuzkümmel"
+      ],
+      [
+        0.5,
+        "TL",
+        "Chiliflocken"
+      ],
+      [
+        0.5,
+        "TL",
+        "Salz"
+      ]
+    ],
+    "steps": [
+      "Sämtliche Zutaten in einen kleinen Topf geben und gründlich verrühren.",
+      "Langsam erhitzen und unter gelegentlichem Rühren 5–10 Minuten sanft köcheln lassen.",
+      "Abkühlen lassen und in ein sauberes Schraubglas oder eine Flasche umfüllen.",
+      "Im Kühlschrank aufbewahren."
+    ],
+    "minutes": 15,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "difficulty": "Einfach",
+    "tags": [
+      "BBQ",
+      "Herd"
+    ],
+    "searchTags": [
+      "bbq",
+      "barbecue",
+      "sauce",
+      "soße",
+      "texas",
+      "honig",
+      "senf",
+      "ketchup",
+      "grillsoße",
+      "pulled pork",
+      "spareribs",
+      "burger"
+    ],
+    "note": "Passend zu Pulled Pork, Spareribs, Burgern und gegrilltem Fleisch. Die Zubereitung war im Screenshot nicht zu sehen; das kurze Einköcheln ist eine freigegebene Empfehlung. Ausbeute und Zeit sind geschätzt. Nicht als haltbar eingekocht behandeln.",
+    "source": "Instagram-Screenshot – BBQ-Sauce inspiriert vom Bar-A-BQ in Montgomery, Texas; Ersteller und genauer Link nicht sichtbar",
+    "sourceUrl": null,
+    "image": "images/037.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   }
 ]
