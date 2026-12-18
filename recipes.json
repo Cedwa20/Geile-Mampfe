@@ -1914,7 +1914,7 @@
     "imageGenerated": true,
     "id": "023",
     "title": "Spätzleblech mit Hähnchen",
-    "description": "Überbackene Spätzle mit mariniertem Hähncheninnenfilet, Zwiebeln, cremiger Kräuter-Frischkäse-Soße und Cheddar. Ohne vorheriges Anbraten.",
+    "description": "Überbackene Spätzle mit mariniertem Hähnchen (Innenfilets oder Geschnetzeltes), Zwiebeln, cremiger Kräuter-Frischkäse-Soße und Cheddar. Ohne vorheriges Anbraten.",
     "servings": 6,
     "minutes": 65,
     "prepMinutes": 15,
@@ -1943,9 +1943,19 @@
         "rote Zwiebel"
       ],
       [
+        2,
+        "",
+        "Paprika (optional, nach Geschmack)"
+      ],
+      [
+        1,
+        "Dose",
+        "Mais (optional, nach Geschmack)"
+      ],
+      [
         800,
         "g",
-        "Hähncheninnenfilet"
+        "Hähncheninnenfilets oder Hähnchengeschnetzeltes"
       ],
       [
         3,
@@ -2022,8 +2032,9 @@
       "Den Backofen auf 210 °C Ober-/Unterhitze vorheizen.",
       "Spätzle auf einem tiefen Backblech oder in einer großen Auflaufform verteilen.",
       "Beide Zwiebeln schälen, halbieren, klein schneiden und über die Spätzle geben.",
-      "Hähncheninnenfilet mit Öl, Paprika, Oregano, Salz und Pfeffer marinieren und gleichmäßig auf den Spätzle verteilen.",
-      "Kräuterfrischkäse, Wasser, Kochsahne, Speisestärke, Gemüsebrühenpulver, Paprika, Salz und Pfeffer mit einem Schneebesen glatt rühren.",
+      "Nach Geschmack die Paprika entkernen, klein schneiden und den Mais abtropfen lassen. Beides nach Wunsch über die Spätzle verteilen.",
+      "Hähncheninnenfilets oder Hähnchengeschnetzeltes mit Öl, Paprikapulver, Oregano, Salz und Pfeffer marinieren und gleichmäßig auf den Spätzle verteilen.",
+      "Kräuterfrischkäse, Wasser, Kochsahne, Speisestärke, Gemüsebrühenpulver, Paprikapulver, Salz und Pfeffer mit einem Schneebesen glatt rühren.",
       "Die Soße gleichmäßig über Fleisch und Spätzle gießen.",
       "Cheddar frisch reiben und darüberstreuen.",
       "Auf der untersten Einschubebene 45–50 Minuten backen, bis das Hähnchen vollständig durchgegart ist."
