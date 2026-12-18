@@ -3216,5 +3216,119 @@
     "image": "images/034.png",
     "imageGenerated": true,
     "imageSource": "KI-generiert"
+  },
+  {
+    "id": "035",
+    "title": "Kartoffel-Linsen-Eintopf mit Hackfleisch",
+    "description": "Herzhafter, cremiger Eintopf mit Hackfleisch, roten Linsen, Kartoffeln, Möhren und Paprika.",
+    "category": "Suppen & Eintöpfe",
+    "servings": 5,
+    "portionUnit": "Portionen",
+    "ingredients": [
+      [
+        500,
+        "g",
+        "Hackfleisch"
+      ],
+      [
+        1,
+        "",
+        "rote Zwiebel"
+      ],
+      [
+        600,
+        "g",
+        "Kartoffeln"
+      ],
+      [
+        300,
+        "g",
+        "Möhren"
+      ],
+      [
+        300,
+        "g",
+        "rote Paprika"
+      ],
+      [
+        40,
+        "g",
+        "Tomatenmark"
+      ],
+      [
+        150,
+        "g",
+        "rote Linsen, ungekocht"
+      ],
+      [
+        1,
+        "l",
+        "Gemüsebrühe"
+      ],
+      [
+        350,
+        "ml",
+        "Kochsahne (15 % Fett)"
+      ],
+      [
+        1,
+        "EL",
+        "italienische Gewürzmischung"
+      ],
+      [
+        null,
+        "",
+        "Salz"
+      ],
+      [
+        null,
+        "",
+        "Pfeffer"
+      ],
+      [
+        null,
+        "",
+        "Paprikapulver edelsüß"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Anbraten"
+      ]
+    ],
+    "steps": [
+      "Kartoffeln und Möhren schälen. Kartoffeln und Paprika würfeln, Möhren in Scheiben schneiden und die Zwiebel fein würfeln.",
+      "Hackfleisch in einem großen Topf mit etwas Öl krümelig anbraten. Zwiebel hinzugeben und mit Salz und Pfeffer würzen.",
+      "Tomatenmark hinzufügen und kurz anrösten.",
+      "Kartoffeln, Paprika und Möhren hinzugeben und etwa 3 Minuten anschwitzen.",
+      "Rote Linsen gründlich abspülen und mit Gemüsebrühe und italienischer Gewürzmischung in den Topf geben.",
+      "Etwa 15–20 Minuten köcheln lassen, bis Kartoffeln und Linsen gar sind.",
+      "Kochsahne unterrühren, kurz erwärmen und mit Salz, Pfeffer und edelsüßem Paprikapulver abschmecken."
+    ],
+    "minutes": 40,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "difficulty": "Einfach",
+    "tags": [
+      "Herd",
+      "One Pot"
+    ],
+    "searchTags": [
+      "kartoffeln",
+      "linsen",
+      "rote linsen",
+      "hackfleisch",
+      "möhren",
+      "karotten",
+      "paprika",
+      "eintopf",
+      "suppe"
+    ],
+    "note": "Persönliche Anpassung: 500 g Hackfleisch statt 400 g Tatar. 350 ml Kochsahne (15 % Fett) als freigegebene Alternative zur Protein-Kochsahne mit Milch; Mengenangabe und Gesamtzeit sind Schätzungen. Der genaue Reel-Link liegt nicht vor.",
+    "source": "Instagram – @gourmet_leicht",
+    "sourceUrl": "https://www.instagram.com/gourmet_leicht/",
+    "image": "images/035.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   }
 ]
