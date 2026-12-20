@@ -3540,5 +3540,115 @@
     "image": "images/037.webp",
     "imageGenerated": true,
     "imageSource": "KI-generiert"
+  },
+  {
+    "id": "038",
+    "title": "Cheeseburger-Pasta",
+    "description": "Cremige Nudelpfanne mit Rinderhackfleisch, Essiggurken, Cherrytomaten und würziger Käsesoße mit typischem Cheeseburger-Geschmack.",
+    "category": "Hauptgerichte",
+    "servings": 5,
+    "portionUnit": "Portionen",
+    "ingredients": [
+      [
+        500,
+        "g",
+        "Nudeln, ungekocht (z. B. Hörnchennudeln)"
+      ],
+      [
+        500,
+        "g",
+        "Rinderhackfleisch"
+      ],
+      [
+        150,
+        "g",
+        "Cherrytomaten"
+      ],
+      [
+        1,
+        "",
+        "rote Zwiebel"
+      ],
+      [
+        3,
+        "",
+        "Essiggurken"
+      ],
+      [
+        200,
+        "ml",
+        "Sahne"
+      ],
+      [
+        2,
+        "EL",
+        "Ketchup"
+      ],
+      [
+        2,
+        "EL",
+        "Mayonnaise"
+      ],
+      [
+        2,
+        "EL",
+        "Gurkenwasser"
+      ],
+      [
+        100,
+        "g",
+        "geriebener Cheddar"
+      ],
+      [
+        null,
+        "",
+        "Salz"
+      ],
+      [
+        null,
+        "",
+        "Paprikapulver, edelsüß"
+      ]
+    ],
+    "steps": [
+      "Nudeln nach Packungsanweisung in Salzwasser kochen und abgießen.",
+      "Rinderhackfleisch in einer großen Pfanne krümelig anbraten und mit Salz würzen.",
+      "Sahne, Ketchup, Mayonnaise und Gurkenwasser in einem separaten Gefäß zu einer gleichmäßigen Burgersoße verrühren.",
+      "Zwiebel und Essiggurken fein würfeln, Cherrytomaten vierteln.",
+      "Das geschnittene Gemüse zum angebratenen Hackfleisch geben, mit Paprikapulver würzen und kurz mitbraten.",
+      "Die vorbereitete Burgersoße hinzugeben und alles vermengen.",
+      "Die gekochten Nudeln unterheben.",
+      "Den geriebenen Cheddar hinzugeben und bei geringer Hitze unter Rühren schmelzen lassen. Abschmecken und servieren."
+    ],
+    "minutes": 20,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "difficulty": "Einfach",
+    "tags": [
+      "Herd",
+      "Pasta",
+      "Hackfleisch",
+      "Meal Prep"
+    ],
+    "searchTags": [
+      "cheeseburger",
+      "burger",
+      "pasta",
+      "nudeln",
+      "hackfleisch",
+      "rinderhack",
+      "cheddar",
+      "essiggurken",
+      "gurkenwasser",
+      "cherrytomaten",
+      "ketchup",
+      "mayonnaise"
+    ],
+    "note": "Alternativ rote Linsennudeln wie im Original verwenden. Falls die Soße zu dick wird, etwas Nudelwasser hinzufügen. Die Handvoll Cherrytomaten wurde mit ca. 150 g angesetzt. Gesamtzeit laut Video etwa 20 Minuten; Einzelzeiten geschätzt.",
+    "source": "Instagram – christoph.mealprep",
+    "sourceUrl": "https://www.instagram.com/reel/DehfnK7Ixb2/",
+    "image": "images/038.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   }
 ]
