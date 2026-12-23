@@ -3759,5 +3759,159 @@
     "image": "images/039.webp",
     "imageGenerated": true,
     "imageSource": "KI-generiert"
+  },
+  {
+    "id": "040",
+    "title": "Crispy Honey Chicken Burger",
+    "description": "Knuspriges Hähnchenfilet mit Cornflakes-Panade aus der Heißluftfritteuse, süß-würziger Honigglasur, cremiger Burgersauce und frischem Salat.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "portionUnit": "Burger",
+    "ingredients": [
+      [
+        2,
+        "Stück",
+        "Hähnchenbrustfilets"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver (für das Hähnchen)"
+      ],
+      [
+        1,
+        "TL",
+        "Knoblauchpulver (für das Hähnchen)"
+      ],
+      [
+        0.5,
+        "TL",
+        "Zwiebelpulver"
+      ],
+      [
+        0.5,
+        "TL",
+        "Salz"
+      ],
+      [
+        0.5,
+        "TL",
+        "schwarzer Pfeffer"
+      ],
+      [
+        60,
+        "g",
+        "Weizenmehl"
+      ],
+      [
+        1,
+        "Stück",
+        "Ei"
+      ],
+      [
+        120,
+        "g",
+        "ungesüßte Cornflakes"
+      ],
+      [
+        null,
+        "",
+        "Öl zum Besprühen"
+      ],
+      [
+        3,
+        "EL",
+        "Honig (Glasur)"
+      ],
+      [
+        1,
+        "EL",
+        "Butter (Glasur)"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver (Glasur)"
+      ],
+      [
+        0.5,
+        "TL",
+        "Knoblauchpulver (Glasur)"
+      ],
+      [
+        1,
+        "EL",
+        "Sriracha (Glasur, optional)"
+      ],
+      [
+        4,
+        "EL",
+        "Mayonnaise (Burgersauce)"
+      ],
+      [
+        2,
+        "EL",
+        "griechischer Joghurt (Burgersauce)"
+      ],
+      [
+        1,
+        "EL",
+        "Sweet-Chili-Sauce (Burgersauce)"
+      ],
+      [
+        1,
+        "TL",
+        "Zitronen- oder Limettensaft (Burgersauce)"
+      ],
+      [
+        4,
+        "Stück",
+        "Burgerbrötchen, vorzugsweise Brioche"
+      ],
+      [
+        null,
+        "",
+        "Blattsalat"
+      ]
+    ],
+    "steps": [
+      "Die Hähnchenbrustfilets waagerecht halbieren, sodass vier dünne Filets entstehen.",
+      "Das Fleisch mit Paprikapulver, Knoblauchpulver, Zwiebelpulver, Salz und Pfeffer würzen.",
+      "Die Cornflakes grob zerdrücken. Mehl, verquirltes Ei und Cornflakes jeweils in separate Schalen geben.",
+      "Die Filets zuerst im Mehl, anschließend im Ei und zuletzt in den Cornflakes wenden. Die Panade leicht andrücken.",
+      "Die panierten Filets von beiden Seiten mit etwas Öl besprühen.",
+      "Bei 200 °C für 12–15 Minuten in der Heißluftfritteuse goldbraun und knusprig garen. Nach der Hälfte der Garzeit wenden und das Fleisch vollständig durchgaren.",
+      "Für die Glasur Honig und Butter gemeinsam erwärmen. Paprikapulver, Knoblauchpulver und optional Sriracha unterrühren.",
+      "Die noch heißen Hähnchenfilets mit der Honigglasur bestreichen.",
+      "Mayonnaise, griechischen Joghurt, Sweet-Chili-Sauce und Zitronen- oder Limettensaft cremig verrühren.",
+      "Die Burgerbrötchen aufschneiden und anrösten. Mit Burgersauce, Salat und glasiertem Crispy Chicken belegen und warm servieren."
+    ],
+    "minutes": 35,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "difficulty": "Einfach",
+    "tags": [
+      "Heißluftfritteuse",
+      "Burger",
+      "Geflügel"
+    ],
+    "searchTags": [
+      "crispy",
+      "chicken",
+      "burger",
+      "hähnchen",
+      "cornflakes",
+      "honig",
+      "sriracha",
+      "sweet chili",
+      "airfryer",
+      "brioche"
+    ],
+    "note": "Vorbereitungszeit geschätzt, Garzeit laut Quelle 12–15 Minuten. Brioche-Brötchen empfohlen. Sriracha nach Geschmack dosieren. Cornflakes nicht zu fein zermahlen. Die Quelle wurde anhand der Screenshots ausgewertet; ein direkter Reel-Link liegt nicht vor.",
+    "source": "Instagram – @sweetlanacooks: Crispy Air Fryer Honey Chicken Burgers",
+    "sourceUrl": "https://www.instagram.com/sweetlanacooks/",
+    "image": "images/040.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   }
 ]
