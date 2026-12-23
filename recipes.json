@@ -3650,5 +3650,114 @@
     "image": "images/038.webp",
     "imageGenerated": true,
     "imageSource": "KI-generiert"
+  },
+  {
+    "id": "039",
+    "title": "Schweinerippchen Wostok Style",
+    "description": "Saftige, würzig marinierte Schweinerippchen auf einem Bett aus Bacon und Zwiebeln, im eigenen Saft geschmort und mit einer karamellisierten BBQ-Kruste überbacken.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "portionUnit": "Portionen",
+    "servingsNote": "3–4 Portionen geschätzt; Originalmenge 3 Rippchenstränge.",
+    "ingredients": [
+      [
+        3,
+        "Stränge",
+        "Spareribs oder Kotelettrippen"
+      ],
+      [
+        100,
+        "g",
+        "Bacon"
+      ],
+      [
+        1,
+        "",
+        "große Zwiebel"
+      ],
+      [
+        null,
+        "",
+        "Senf zum Bestreichen (optional)"
+      ],
+      [
+        null,
+        "",
+        "BBQ-Sauce zum Glasieren (optional)"
+      ],
+      [
+        4,
+        "EL",
+        "Paprikapulver"
+      ],
+      [
+        3,
+        "TL",
+        "brauner Zucker"
+      ],
+      [
+        1,
+        "TL",
+        "Knoblauchpulver"
+      ],
+      [
+        1,
+        "TL",
+        "Salz"
+      ],
+      [
+        0.5,
+        "TL",
+        "Chilipulver"
+      ],
+      [
+        0.5,
+        "TL",
+        "Kreuzkümmel"
+      ],
+      [
+        0.5,
+        "TL",
+        "schwarzer Pfeffer"
+      ]
+    ],
+    "steps": [
+      "Den Backofen auf 160 °C Ober-/Unterhitze vorheizen.",
+      "Den Boden eines Dutch Ovens oder emaillierten Gusseisentopfes vollständig mit Baconscheiben auslegen.",
+      "Die Zwiebel in dünne Halbringe schneiden und gleichmäßig auf dem Bacon verteilen.",
+      "Die Silberhaut auf der Knochenseite der Rippchen lösen und mit Küchenpapier abziehen.",
+      "Die Rippchen nach Belieben dünn mit Senf bestreichen.",
+      "Paprikapulver, Zucker, Knoblauchpulver, Salz, Chili, Kreuzkümmel und Pfeffer vermengen und die Rippchen beidseitig großzügig damit einreiben.",
+      "Die Rippchen hochkant und spiralförmig von außen nach innen in den Topf stellen. Keine zusätzliche Flüssigkeit hinzugeben.",
+      "Den Topf verschließen und die Rippchen 150 Minuten im Backofen schmoren lassen.",
+      "Den Deckel abnehmen und die Rippchen nach Belieben mit BBQ-Sauce bestreichen.",
+      "Weitere 30 Minuten ohne Deckel bei 160 °C Ober-/Unterhitze garen, bis sich eine schöne Kruste gebildet hat.",
+      "Die Rippchen mit dem geschmorten Bacon, den Zwiebeln und dem Bratensaft servieren. Dazu passen Salzkartoffeln."
+    ],
+    "minutes": 200,
+    "prepMinutes": 20,
+    "cookMinutes": 180,
+    "difficulty": "Einfach",
+    "tags": [
+      "Dutch Oven",
+      "Backofen",
+      "BBQ",
+      "Schweinefleisch"
+    ],
+    "searchTags": [
+      "rippchen",
+      "schweinerippchen",
+      "spareribs",
+      "kotelettrippen",
+      "wostok",
+      "bacon",
+      "schweinefleisch"
+    ],
+    "note": "Baconmenge, Portionszahl und Vorbereitungszeit geschätzt. Die Einheit TL bei Kreuzkümmel und Pfeffer wurde aus dem Zusammenhang ergänzt. Alternativ zum Topfdeckel Backpapier und Alufolie verwenden. Salzkartoffeln optional als Beilage, mit Bacon, Zwiebeln und Bratensaft servieren. Die BBQ-Sauce erst nach 150 Minuten auftragen.",
+    "source": "Instagram – @wostok_style",
+    "sourceUrl": "https://www.instagram.com/reel/DhS6YhDgEZA/",
+    "image": "images/039.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   }
 ]
