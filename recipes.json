@@ -3913,5 +3913,488 @@
     "image": "images/040.webp",
     "imageGenerated": true,
     "imageSource": "KI-generiert"
+  },
+  {
+    "id": "041",
+    "title": "Rindergulasch nach ungarischer Art",
+    "description": "Deftiges geschmortes Rindergulasch mit bunter Paprika, Mais, dunklem Bier und kräftiger Paprikawürze.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "portionUnit": "Portionen",
+    "servingsNote": "Mit Brot als Beilage, nach Hunger auch für mehr Personen.",
+    "ingredients": [
+      [
+        4,
+        "Stück",
+        "Gemüsezwiebeln"
+      ],
+      [
+        6,
+        "Stück",
+        "bunte Paprika"
+      ],
+      [
+        1500,
+        "g",
+        "Rindergulasch"
+      ],
+      [
+        2,
+        "EL",
+        "Pflanzenöl"
+      ],
+      [
+        2,
+        "EL",
+        "Tomatenmark"
+      ],
+      [
+        2,
+        "TL",
+        "Salz"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        2,
+        "TL",
+        "Paprikapulver edelsüß"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver rosenscharf"
+      ],
+      [
+        1,
+        "TL",
+        "geräuchertes Paprikapulver"
+      ],
+      [
+        500,
+        "ml",
+        "Rinderfond"
+      ],
+      [
+        250,
+        "ml",
+        "dunkles Bier"
+      ],
+      [
+        4,
+        "Stück",
+        "Knoblauchzehen"
+      ],
+      [
+        1,
+        "Dose",
+        "Mais, abgetropft"
+      ],
+      [
+        null,
+        "",
+        "Brot als Beilage"
+      ]
+    ],
+    "steps": [
+      "Zwiebeln und Knoblauch fein würfeln. Paprika und Rindfleisch in mundgerechte Stücke schneiden.",
+      "Den FT9 mit 30 durchgeglühten Briketts unter dem Topf auf starke Unterhitze (ca. 250 °C) bringen. Das Öl erhitzen und das Rind portionsweise kräftig anbraten. Fleisch herausnehmen.",
+      "Zwiebeln und Paprika im Bratfett anschwitzen, Knoblauch kurz mitdünsten. Fleisch und Tomatenmark zugeben und kurz rösten. Alle Gewürze einrühren.",
+      "Rinderfond und Bier angießen, abgetropften Mais hinzufügen und den Deckel schließen.",
+      "Auf ca. 160 °C umstellen (14 Briketts auf den Deckel, 8 unter den Topf). Rund 2 Stunden schmoren, bis das Fleisch zart ist. Mit Brot servieren."
+    ],
+    "minutes": 150,
+    "prepMinutes": 30,
+    "cookMinutes": 120,
+    "difficulty": "Einfach",
+    "tags": [
+      "Dutch Oven",
+      "Kessel",
+      "Rindfleisch"
+    ],
+    "searchTags": [
+      "gulasch",
+      "ungarisch",
+      "rind",
+      "paprika",
+      "mais",
+      "bier"
+    ],
+    "note": "FT9; alternativ im Kessel bei sanfter Hitze schmoren. Vorbereitungszeit geschätzt. Knoblauch, Mais und Brot sind persönliche Ergänzungen; geräuchertes Paprikapulver gehört fest dazu.",
+    "source": "Tim Ziegeweidt und Sebastian Buchner: Sauerländer BBCrew – Dutch Oven: Rezepte, Tipps und heiße Kohlen (2018), S. 38",
+    "sourceUrl": "https://amzn.eu/d/08TQiLis",
+    "image": "images/041.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
+  },
+  {
+    "id": "042",
+    "title": "Cola-Fleisch mit Kirschen",
+    "description": "Zart geschmortes Rindfleisch in einer süß-würzigen Cola-Kirsch-Sauce, das sich wie Pulled Beef zerrupfen lässt.",
+    "category": "Hauptgerichte",
+    "servings": 4,
+    "portionUnit": "Portionen",
+    "ingredients": [
+      [
+        2,
+        "EL",
+        "Schweineschmalz"
+      ],
+      [
+        1500,
+        "g",
+        "falsches Filet vom Rind"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        600,
+        "ml",
+        "Sweet-Chili-Sauce"
+      ],
+      [
+        680,
+        "g",
+        "Schattenmorellen oder Kirschen aus dem Glas, mit Saft"
+      ],
+      [
+        1,
+        "l",
+        "Cola"
+      ],
+      [
+        2,
+        "Tüten",
+        "Zwiebelsuppe (Fertigprodukt)"
+      ]
+    ],
+    "steps": [
+      "Den FT6 mit 30 glühenden Briketts unter dem Topf stark erhitzen (ca. 250 °C). Schweineschmalz schmelzen und das Rindfleisch rundum kräftig anbraten.",
+      "Mit Pfeffer würzen. Sweet-Chili-Sauce, Kirschen samt Saft, Cola und Zwiebelsuppenpulver zugeben, verrühren und den Deckel auflegen.",
+      "Bei ca. 150 °C mit 12 Briketts oben und 8 unten etwa 2,5 Stunden köcheln. Falls das Fleisch noch nicht leicht zerfällt, weitergaren.",
+      "Das zarte Fleisch mit zwei Gabeln zerrupfen, unter die Sauce mischen und ohne Deckel einkochen, bis sie sämig ist."
+    ],
+    "minutes": 165,
+    "prepMinutes": 15,
+    "cookMinutes": 150,
+    "difficulty": "Einfach",
+    "tags": [
+      "Dutch Oven",
+      "Rindfleisch"
+    ],
+    "searchTags": [
+      "cola",
+      "kirsch",
+      "kirschen",
+      "pulled beef",
+      "rind",
+      "schmorbraten"
+    ],
+    "note": "FT6. Die 2,5 Stunden sind die Schmorzeit laut Kochbuch; Anbraten und abschließendes Einkochen können die Gesamtzeit verlängern. Vorbereitungszeit geschätzt.",
+    "source": "Tim Ziegeweidt und Sebastian Buchner: Sauerländer BBCrew – Dutch Oven: Rezepte, Tipps und heiße Kohlen (2018), S. 55",
+    "sourceUrl": "https://amzn.eu/d/08TQiLis",
+    "image": "images/042.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
+  },
+  {
+    "id": "043",
+    "title": "Zwiebelkuchen mit Speck",
+    "description": "Herzhafter Zwiebelkuchen aus Quarkteig mit würziger Zwiebel-Speck-Füllung und goldbrauner Kruste.",
+    "category": "Brot & Gebäck",
+    "servings": 6,
+    "portionUnit": "Portionen",
+    "ingredients": [
+      [
+        250,
+        "g",
+        "Weizenmehl Type 550 (Teig)"
+      ],
+      [
+        250,
+        "g",
+        "Speisequark (Teig)"
+      ],
+      [
+        125,
+        "ml",
+        "lauwarmes Wasser (Teig)"
+      ],
+      [
+        1,
+        "TL",
+        "Salz (Teig)"
+      ],
+      [
+        8,
+        "Stück",
+        "große Zwiebeln"
+      ],
+      [
+        125,
+        "g",
+        "Butter"
+      ],
+      [
+        150,
+        "g",
+        "gewürfelter Speck"
+      ],
+      [
+        2,
+        "Stück",
+        "Knoblauchzehen"
+      ],
+      [
+        125,
+        "g",
+        "Joghurt (3,8 % Fett)"
+      ],
+      [
+        100,
+        "ml",
+        "Sahne"
+      ],
+      [
+        3,
+        "Stück",
+        "Eier (M)"
+      ],
+      [
+        1,
+        "TL",
+        "Salz (Belag)"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver edelsüß"
+      ]
+    ],
+    "steps": [
+      "Mehl, Quark, Wasser und Salz zu einem glatten Teig kneten. Zugedeckt 1 Stunde im Kühlschrank ruhen lassen.",
+      "Zwiebeln fein würfeln und mit dem Speck in Butter ohne Deckel gründlich dünsten, bis ein Großteil der Flüssigkeit verdampft ist. Abkühlen lassen.",
+      "Knoblauch fein hacken. Joghurt, Sahne und Eier verrühren, die abgekühlte Zwiebel-Speck-Mischung und den Knoblauch einarbeiten. Mit Salz, Pfeffer und Paprika würzen.",
+      "Den FT9 mit Backpapier auslegen. Teig ausrollen, in den Topf geben und einen etwa 10 cm hohen Rand formen. Die Füllung hineingeben.",
+      "Mit 15 glühenden Briketts oben und 9 unten bei etwa 180 °C ca. 45 Minuten goldbraun backen."
+    ],
+    "minutes": 120,
+    "prepMinutes": null,
+    "cookMinutes": 45,
+    "restMinutes": 60,
+    "difficulty": "Mittel",
+    "tags": [
+      "Dutch Oven",
+      "Herzhaftes Gebäck"
+    ],
+    "searchTags": [
+      "zwiebelkuchen",
+      "speck",
+      "quarkteig",
+      "kuchen",
+      "zwiebeln"
+    ],
+    "note": "FT9. Die Gesamtzeit von ca. 2 Stunden stammt aus dem Buch; Zubereitung des Belags während der Teigruhe. Zwiebeln unbedingt gründlich ohne Deckel ausdünsten, damit die Füllung nicht wässrig wird.",
+    "source": "Tim Ziegeweidt und Sebastian Buchner: Sauerländer BBCrew – Dutch Oven: Rezepte, Tipps und heiße Kohlen (2018), S. 120",
+    "sourceUrl": "https://amzn.eu/d/08TQiLis",
+    "image": "images/043.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
+  },
+  {
+    "id": "044",
+    "title": "Kartoffelgratin mit Schinken und Zwiebeln",
+    "description": "Cremiges Kartoffelgratin mit Schinkenwürfeln, Zwiebeln und einer goldbraunen Parmesankruste.",
+    "category": "Hauptgerichte",
+    "servings": 2,
+    "portionUnit": "Portionen",
+    "servingsNote": "2 als Hauptgericht oder 3–4 als Beilage nach persönlicher Angabe.",
+    "ingredients": [
+      [
+        1250,
+        "g",
+        "Kartoffeln (1–1,5 kg)"
+      ],
+      [
+        2,
+        "EL",
+        "Butter"
+      ],
+      [
+        2,
+        "Stück",
+        "Knoblauchzehen"
+      ],
+      [
+        400,
+        "ml",
+        "Sahne"
+      ],
+      [
+        2,
+        "TL",
+        "Salz"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        0.75,
+        "TL",
+        "geriebene Muskatnuss"
+      ],
+      [
+        100,
+        "g",
+        "Parmesan"
+      ],
+      [
+        2.5,
+        "Stück",
+        "Zwiebeln (2–3)"
+      ],
+      [
+        250,
+        "g",
+        "Schinkenwürfel"
+      ]
+    ],
+    "steps": [
+      "Kartoffeln waschen, nach Bedarf schälen und in dünne Scheiben hobeln. Zwiebeln in dünne Ringe oder Würfel schneiden.",
+      "Dutch Oven FT4.5 mit Butter einfetten. Kartoffeln, Zwiebeln und Schinkenwürfel abwechselnd schichten.",
+      "Knoblauch pressen und mit Sahne, Salz, Pfeffer und Muskat verrühren. Gleichmäßig über die Kartoffeln gießen und mit geriebenem Parmesan bestreuen.",
+      "Bei ca. 180 °C mit 12 glühenden Briketts oben und 8 unten etwa 50 Minuten garen. Bei der größeren Kartoffelmenge mit einem Messer prüfen, ob auch die unteren Schichten weich sind; bei Bedarf länger garen."
+    ],
+    "minutes": 70,
+    "prepMinutes": 20,
+    "cookMinutes": 50,
+    "difficulty": "Einfach",
+    "tags": [
+      "Dutch Oven",
+      "Auflauf",
+      "Beilage"
+    ],
+    "searchTags": [
+      "kartoffelgratin",
+      "kartoffelauflauf",
+      "schinken",
+      "parmesan",
+      "zwiebeln"
+    ],
+    "note": "FT4.5, bei 1,5 kg Kartoffeln auf genügend Platz achten und bei Bedarf einen größeren Topf nehmen. Kartoffeln 1–1,5 kg, Zwiebeln 2–3 Stück, 100 g Parmesan und ca. 250 g Schinkenwürfel sind persönliche Anpassungen; die Vorbereitungszeit ist geschätzt. Garzeit kann bei größerer Füllmenge länger sein.",
+    "source": "Tim Ziegeweidt und Sebastian Buchner: Sauerländer BBCrew – Dutch Oven: Rezepte, Tipps und heiße Kohlen (2018), S. 129",
+    "sourceUrl": "https://amzn.eu/d/08TQiLis",
+    "image": "images/044.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
+  },
+  {
+    "id": "045",
+    "title": "Mac ’n’ Cheese",
+    "description": "Cremige Makkaroni mit Cheddar und Parmesan, überbacken mit einer knusprigen Pankokruste.",
+    "category": "Hauptgerichte",
+    "servings": 6,
+    "portionUnit": "Portionen",
+    "ingredients": [
+      [
+        100,
+        "g",
+        "Butter (70 g Sauce, 30 g Kruste)"
+      ],
+      [
+        40,
+        "g",
+        "Mehl"
+      ],
+      [
+        400,
+        "ml",
+        "Milch"
+      ],
+      [
+        200,
+        "ml",
+        "Sahne"
+      ],
+      [
+        0.5,
+        "TL",
+        "Salz"
+      ],
+      [
+        1,
+        "TL",
+        "Pfeffer"
+      ],
+      [
+        1,
+        "TL",
+        "Paprikapulver edelsüß"
+      ],
+      [
+        300,
+        "g",
+        "Cheddar"
+      ],
+      [
+        100,
+        "g",
+        "Parmesan"
+      ],
+      [
+        300,
+        "g",
+        "Makkaroni"
+      ],
+      [
+        50,
+        "g",
+        "Pankomehl"
+      ]
+    ],
+    "steps": [
+      "70 g Butter schmelzen und das Mehl darin unter Rühren leicht anschwitzen. Milch und Sahne mischen und nach und nach unterrühren. Etwa 10 Minuten sanft köcheln lassen; mit Salz, Pfeffer und Paprika würzen.",
+      "Cheddar und Parmesan reiben. Makkaroni in Salzwasser bissfest kochen, abgießen und mit der heißen Sauce sowie dem geriebenen Käse vermengen. In den Dutch Oven geben.",
+      "Die übrigen 30 g Butter schmelzen, das Pankomehl darin leicht anrösten. Über den Nudeln verteilen und den Topf verschließen.",
+      "Im FT6 bei ca. 180 °C mit 14 glühenden Briketts oben und 8 unten 30–40 Minuten goldbraun überbacken."
+    ],
+    "minutes": 60,
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "difficulty": "Einfach",
+    "tags": [
+      "Dutch Oven",
+      "Herd",
+      "Auflauf",
+      "Beilage"
+    ],
+    "searchTags": [
+      "mac and cheese",
+      "mac n cheese",
+      "makkaroni",
+      "cheddar",
+      "parmesan",
+      "käsenudeln",
+      "panko"
+    ],
+    "note": "FT6, alternativ FT4.5; für den kleineren Topf Brikettmenge entsprechend anpassen. Ideal als Beilage zu Pulled Pork oder als eigenständiges Gericht. Vorbereitungszeit und Gesamtzeit geschätzt; Backzeit laut Buch 30–40 Minuten.",
+    "source": "Tim Ziegeweidt und Sebastian Buchner: Sauerländer BBCrew – Dutch Oven: Rezepte, Tipps und heiße Kohlen (2018), S. 135",
+    "sourceUrl": "https://amzn.eu/d/08TQiLis",
+    "image": "images/045.webp",
+    "imageGenerated": true,
+    "imageSource": "KI-generiert"
   }
 ]
